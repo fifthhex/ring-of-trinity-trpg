@@ -2,6 +2,20 @@
 
 The English README is [here (README.md)](README.md).
 
+## Rulebook (Japanese) / ルールブック（日本語）
+
+1. [序章 (Introduction)](proofs/ja/rulebook/2010_introduction.md)
+1. [冒険者 (Adventurers)](proofs/ja/rulebook/2020_adventurers.md)
+1. [装備と雇用 (Equipment and Hiring)](proofs/ja/rulebook/2030_equipment-and-hiring.md)
+1. [呪文と魔法 (Spells and Magic)](proofs/ja/rulebook/2040_spells-and-magic.md)
+1. [ダンジョンと荒野 (Dungeons and Wilderness)](proofs/ja/rulebook/2050_dungeons-and-wilderness.md)
+1. [遭遇と戦闘 (Encounters and Combat)](proofs/ja/rulebook/2060_encounters-and-combat.md)
+1. [モンスター (Monsters)](proofs/ja/rulebook/2070_monsters.md)
+1. [財宝 (Treasure)](proofs/ja/rulebook/2080_treasure.md)
+1. [GMの手引き (Game Mastering)](proofs/ja/rulebook/2090_game-mastering.md)
+1. [拠点 (Strongholds)](proofs/ja/rulebook/2100_strongholds.md)
+1. [水上の冒険 (Waterborne Adventures)](proofs/ja/rulebook/2110_waterborne-adventures.md)
+
 **リング・オブ・トリニティTRPG（RoT）**
 
 **古典的なダンジョン探索の面白さを、オープンなルールと出版の仕組みで未来へ。**
