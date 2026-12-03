@@ -1,0 +1,13 @@
+build_id,race,class_1,class_2
+human_fighter,human,fighter,
+human_cleric,human,cleric,
+human_magic_user,human,magic_user,
+human_thief,human,thief,
+elf_fighter,elf,fighter,
+elf_magic_user,elf,magic_user,
+elf_cleric,elf,cleric,
+elf_fighter_magic_user,elf,fighter,magic_user
+elf_thief,elf,thief,
+dwarf_fighter,dwarf,fighter,
+halfling_fighter,halfling,fighter,
+halfling_thief,halfling,thief,

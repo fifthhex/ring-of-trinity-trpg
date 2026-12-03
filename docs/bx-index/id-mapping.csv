@@ -1,0 +1,240 @@
+old_id,new_id,mapping_status,basis,record_stage,final_id,id_type,b3_rule_id,b4_split,b2_rule_id,b2_round1_rule_id,legacy_provisional_id,b3_relation,id_category_b3,canonical_category,historical_final_unit_id,historical_b3_unit_id,reference_targets_final,id_status,note,resolution_status,id_approval_evidence_verification
+,,,,B4,RL-CHR-001,RULE,CHR-R01,,CHR-R01,CHR-R01,,SAME,CHR,CHR,MU-CHR-01,U-CHR-01,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CHR-002,RULE,CHR-R02a,,CHR-R02a,CHR-R02a,,SAME,CHR,CHR,MU-CHR-03,U-CHR-03,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CHR-003,RULE,CHR-R02b,,CHR-R02b,CHR-R02b,,SAME,CHR,CHR,MU-CHR-02,U-CHR-02,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CHR-004,RULE,CHR-R03,,CHR-R03,CHR-R03,,SAME,CHR,CHR,MU-CHR-04,U-CHR-04,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CHR-005,RULE,CHR-R04,,CHR-R04,CHR-R04,,SAME,CHR,CHR,MU-CHR-05,U-CHR-05,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CHR-006,RULE,CHR-R05,,CHR-R05,CHR-R05,,SAME,CHR,CHR,MU-CHR-06,U-CHR-06,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CLS-001,RULE,CLS-R01-M1,,CLS-R01,CLS-R01,,SPLIT,CLS,CLS,MU-CLS-01,U-CLS-01,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CLS-002,RULE,CLS-R01-M2,,CLS-R01,CLS-R01,,SPLIT,CLS,CLS,MU-CLS-02,U-CLS-02,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CLS-003,RULE,CLS-R02-M1,,CLS-R02,CLS-R02,,SPLIT,CLS,CLS,MU-CLS-03,U-CLS-03,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CLS-004,RULE,CLS-R02-M2,,CLS-R02,CLS-R02,,SPLIT,CLS,CLS,MU-CLS-04,U-CLS-04,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CLS-005,RULE,CLS-R02-M3,,CLS-R02,CLS-R02,,SPLIT,CLS,CLS,MU-CLS-02,U-CLS-02,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CLS-006,RULE,CLS-R03a-M1,,CLS-R03a,CLS-R03a,,SPLIT,CLS,CLS,MU-CLS-05,U-CLS-05,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CLS-007,RULE,CLS-R03a-M2,B4分割,CLS-R03a,CLS-R03a,,SPLIT,CLS,CLS,MU-CLS-05,U-CLS-05,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CLS-008,RULE,CLS-R03a-M2,B4分割,CLS-R03a,CLS-R03a,,SPLIT,CLS,CLS,MU-CLS-02,U-CLS-02,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CLS-009,RULE,CLS-R03b,,CLS-R03b,CLS-R03b,,SAME,CLS,CLS,MU-CLS-06,U-CLS-06,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CLS-010,RULE,CLS-R04,,CLS-R04,CLS-R04,,SAME,CLS,CLS,MU-CLS-07,U-CLS-07,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CLS-011,RULE,CLS-R05a,,CLS-R05a,CLS-R05a,,SAME,CLS,CLS,MU-CLS-08,U-CLS-08,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CLS-012,RULE,CLS-R05b,,CLS-R05b,CLS-R05b,,SAME,CLS,CLS,MU-CLS-09,U-CLS-09,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-EQP-001,RULE,EQP-R01a,,EQP-R01a,EQP-R01a,,SAME,EQP,EQP,MU-EQP-01,U-EQP-01,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-EQP-002,RULE,EQP-R01b,,EQP-R01b,EQP-R01b,,SAME,EQP,EQP,MU-EQP-01,U-EQP-01,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-EQP-003,RULE,EQP-R02,,EQP-R02,EQP-R02,,SAME,EQP,EQP,MU-EQP-02,U-EQP-02,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-EQP-004,RULE,EQP-R03a,,EQP-R03a,EQP-R03a,,SAME,EQP,EQP,MU-EQP-03,U-EQP-03,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-EQP-005,RULE,EQP-R03b,,EQP-R03b,EQP-R03b,,SAME,EQP,EQP,MU-EQP-03,U-EQP-03,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RF-EQP-01,REFERENCE,EQP-R04,,EQP-R04,EQP-R04,,REFERENCE,EQP,TRS,MU-TRS-05,U-TRS-05,RL-TRS-005,APPROVED（B4-01体系・B4-05個別割当）,参照の掲載側カテゴリで採番。参照先は別カテゴリ,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-SPL-001,RULE,SPL-G01,,SPL-G01,SPL-G01,,SAME,SPL,SPL,MU-SPL-01,U-SPL-01,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-SPL-002,RULE,SPL-G02,,SPL-G02,SPL-G02,,SAME,SPL,SPL,MU-SPL-02,U-SPL-02,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-SPL-003,RULE,SPL-G03,,SPL-G03,SPL-G03,,SAME,SPL,SPL,MU-SPL-03,U-SPL-03,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-SPL-004,RULE,SPL-G04,,SPL-G04,SPL-G04,,SAME,SPL,SPL,MU-SPL-04,U-SPL-04,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-SPL-005,RULE,SPL-G05a,,SPL-G05a,SPL-G05a,,SAME,SPL,SPL,MU-SPL-05,U-SPL-05,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-SPL-006,RULE,SPL-G05b-M1,,SPL-G05b,SPL-G05b,,SPLIT,SPL,SPL,MU-SPL-06,U-SPL-06,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-SPL-007,RULE,SPL-G05b-G1,,SPL-G05b,SPL-G05b,,SPLIT,SPL,SPL,MU-SPL-06,U-SPL-06,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-SPL-008,RULE,SPL-G06-M1,,SPL-G06,SPL-G06,,SPLIT,SPL,SPL,MU-SPL-07,U-SPL-07,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-SPL-009,RULE,SPL-G06-G1,,SPL-G06,SPL-G06,,SPLIT,SPL,SPL,MU-SPL-07,U-SPL-07,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,,EXCLUDED,SPL-X01,,SPL-X01,SPL-X01,,EXCLUDED,SPL,SPL,,,,IDなし（OUT_OF_SCOPE。B4-07）,,,NOT_APPLICABLE（承認済みID割当ではない）
+,,,,B4,RL-ADV-001,RULE,ADV-R01,,ADV-R01,ADV-R01,,SAME,ADV,ADV,MU-ADV-01,U-ADV-01,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-ADV-002,RULE,ADV-R02,,ADV-R02,ADV-R02,,SAME,ADV,ADV,MU-ADV-02,U-ADV-02,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-ADV-003,RULE,ADV-R03,,ADV-R03,ADV-R03,,SAME,ADV,ADV,MU-ADV-03,U-ADV-03,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-ADV-004,RULE,ADV-R04,,ADV-R04,ADV-R04,,SAME,ADV,ADV,MU-ADV-04,U-ADV-04,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-ADV-005,RULE,ADV-R05,,ADV-R05,ADV-R05,,SAME,ADV,ADV,MU-ADV-05,U-ADV-05,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-ADV-006,RULE,ADV-R06-M1,,ADV-R06,ADV-R06,,SPLIT,ADV,ADV,MU-ADV-06,U-ADV-06,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-ADV-007,RULE,ADV-R06-M2,,ADV-R06,ADV-R06,,SPLIT,ADV,ADV,MU-ADV-06,U-ADV-06,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-ADV-008,RULE,ADV-R07,,ADV-R07,ADV-R07,,SAME,ADV,ADV,MU-ADV-07,U-ADV-07,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-ADV-009,RULE,ADV-R08-M1,,ADV-R08,ADV-R08,,SPLIT,ADV,ADV,MU-ADV-08,U-ADV-08,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-ADV-010,RULE,ADV-R08-M2,,ADV-R08,ADV-R08,,SPLIT,ADV,ADV,MU-ADV-09,U-ADV-09,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-ADV-011,RULE,ADV-R08-G1,,ADV-R08,ADV-R08,,SPLIT,ADV,ADV,MU-ADV-09,U-ADV-09,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-ADV-012,RULE,ADV-R09-M1,,ADV-R09,ADV-R09,,SPLIT,ADV,ADV,MU-ADV-10,U-ADV-10,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-ADV-013,RULE,ADV-R09-M2,,ADV-R09,ADV-R09,,SPLIT,ADV,ADV,MU-ADV-10,U-ADV-10,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-ADV-014,RULE,ADV-R09-M3,,ADV-R09,ADV-R09,,SPLIT,ADV,ADV,MU-ADV-10,U-ADV-10,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-ADV-015,RULE,ADV-R09-G1,,ADV-R09,ADV-R09,,SPLIT,ADV,ADV,MU-ADV-10,U-ADV-10,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RF-ADV-01,REFERENCE,ADV-R10,,ADV-R10,ADV-R10,,REFERENCE,ADV,CAM,,U-CAM-01,RL-CAM-001;RL-CAM-004;RL-CAM-008,APPROVED（B4-01体系・B4-05個別割当）,参照の掲載側カテゴリで採番。参照先は別カテゴリ,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-ADV-016,RULE,ADV-R11,,ADV-R11,ADV-R11,ADV-T17,SAME,ADV,ADV,MU-ADV-11,U-ADV-11,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RF-ADV-02,REFERENCE,ADV-R12,,ADV-R12,ADV-R12,ADV-T09,REFERENCE,ADV,DMG,,U-DMG-03,RL-DMG-005;RL-DMG-010,APPROVED（B4-01体系・B4-05個別割当）,参照の掲載側カテゴリで採番。参照先は別カテゴリ,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RF-ADV-03,REFERENCE,ADV-R13,,ADV-R13,ADV-R13,ADV-T18,REFERENCE,ADV,ADV,,,RL-EQP-001;RL-EQP-003;RL-ADV-008;RL-WAR-001;RL-ADV-011,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-001,RULE,CBT-T01,,CBT-T01,CBT-T01,,SAME,CBT,CBT,MU-CBT-01,U-CBT-01,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-002,RULE,CBT-T02,,CBT-T02,CBT-T02,,SAME,CBT,CBT,MU-CBT-01,U-CBT-01,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-003,RULE,CBT-T03,,CBT-T03,CBT-T03,,SAME,CBT,CBT,MU-CBT-02,U-CBT-02,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-004,RULE,CBT-T04,,CBT-T04,CBT-T04,,SAME,CBT,CBT,MU-CBT-02,U-CBT-02,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-005,RULE,CBT-T19a,,CBT-T19a,CBT-T19a,,SAME,CBT,CBT,MU-CBT-02,U-CBT-02,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-006,RULE,CBT-T05a,,CBT-T05a,CBT-T05a,,SAME,CBT,CBT,MU-CBT-04,U-CBT-04,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-007,RULE,CBT-T05b,,CBT-T05b,CBT-T05b,,SAME,CBT,CBT,MU-CBT-05,U-CBT-05,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-008,RULE,CBT-T07,,CBT-T07,CBT-T07,,SAME,CBT,CBT,MU-CBT-06,U-CBT-06,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-009,RULE,CBT-T06,,CBT-T06,CBT-T06,,SAME,CBT,CBT,MU-CBT-03,U-CBT-03,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-010,RULE,CBT-T08-M1,,CBT-T08,CBT-T08,,SPLIT,CBT,CBT,MU-CBT-07,U-CBT-07,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RF-CBT-01,REFERENCE,CBT-T08-R1,,CBT-T08,CBT-T08,,REFERENCE_SPLIT,CBT,ADV,MU-ADV-11,U-ADV-11,RL-ADV-016,APPROVED（B4-01体系・B4-05個別割当）,参照の掲載側カテゴリで採番。参照先は別カテゴリ,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-011,RULE,CBT-T09,,CBT-T09,CBT-T09,,SAME,CBT,CBT,MU-CBT-07,U-CBT-07,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-012,RULE,CBT-T10,,CBT-T10,CBT-T10,,SAME,CBT,CBT,MU-CBT-08,U-CBT-08,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-013,RULE,CBT-T11,,CBT-T11,CBT-T11,,SAME,CBT,CBT,MU-CBT-10,U-CBT-10,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-014,RULE,CBT-T12,,CBT-T12,CBT-T12,,SAME,CBT,CBT,MU-CBT-11,U-CBT-11,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-015,RULE,CBT-T19b-M1,,CBT-T19b,CBT-T19b,,SPLIT,CBT,CBT,MU-CBT-08,U-CBT-08,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RF-CBT-02,REFERENCE,CBT-T19b-R1,,CBT-T19b,CBT-T19b,,REFERENCE_SPLIT,CBT,CBT,,U-CBT-17,EXT:docs/saving-throws/,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-016,RULE,CBT-T10a,,CBT-T10a,CBT-T10a,,SAME,CBT,CBT,MU-CBT-09,U-CBT-09,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-017,RULE,CBT-T13-M1,,CBT-T13,CBT-T13,,SPLIT,CBT,CBT,MU-CBT-12,U-CBT-12,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RF-CBT-03,REFERENCE,CBT-T13-R1,,CBT-T13,CBT-T13,,REFERENCE_SPLIT,CBT,ADV,MU-ADV-06,U-ADV-06,RL-ADV-007,APPROVED（B4-01体系・B4-05個別割当）,参照の掲載側カテゴリで採番。参照先は別カテゴリ,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-018,RULE,CBT-T14,,CBT-T14,CBT-T14,,SAME,CBT,CBT,MU-CBT-13,U-CBT-13,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-019,RULE,CBT-T15a,,CBT-T15a,CBT-T15a,,SAME,CBT,CBT,MU-CBT-14,U-CBT-14,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-020,RULE,CBT-T15b,,CBT-T15b,CBT-T15b,,SAME,CBT,CBT,MU-CBT-14,U-CBT-14,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-021,RULE,CBT-T15c,,CBT-T15c,CBT-T15c,,SAME,CBT,CBT,MU-CBT-14,U-CBT-14,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-022,RULE,CBT-T15d,,CBT-T15d,CBT-T15d,,SAME,CBT,CBT,MU-CBT-14,U-CBT-14,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-023,RULE,CBT-T19c,,CBT-T19c,CBT-T19c,,SAME,CBT,CBT,MU-CBT-12,U-CBT-12,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-024,RULE,CBT-T19d,,CBT-T19d,CBT-T19d,,SAME,CBT,CBT,MU-CBT-15,U-CBT-15,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-025,RULE,CBT-T19f,,CBT-T19f,CBT-T19f,,SAME,CBT,CBT,MU-CBT-14,U-CBT-14,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-026,RULE,CBT-T19e,,CBT-T19e,CBT-T19e,,SAME,CBT,CBT,MU-CBT-16,U-CBT-16,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-027,RULE,CBT-T16,,CBT-T16,CBT-T16,,SAME,CBT,CBT,MU-CBT-17,U-CBT-17,EXT:docs/saving-throws/,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-028,RULE,CBT-T17,,CBT-T17,CBT-T17,,SAME,CBT,CBT,MU-CBT-18,U-CBT-18,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-029,RULE,CBT-T18,,CBT-T18,CBT-T18,,SAME,CBT,CBT,MU-CBT-19,U-CBT-19,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CBT-030,RULE,CBT-G01,,CBT-G01,CBT-G01,,SAME,CBT,CBT,MU-CBT-10,U-CBT-10,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-MON-001,RULE,MON-G01,,MON-G01,MON-G01,,SAME,MON,MON,MU-MON-01,U-MON-01,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-MON-002,RULE,MON-G02,,MON-G02,MON-G02,,SAME,MON,MON,MU-MON-02,U-MON-02,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-MON-003,RULE,MON-G03,,MON-G03,MON-G03,,SAME,MON,MON,MU-MON-03,U-MON-03,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-MON-004,RULE,MON-G04,,MON-G04,MON-G04,,SAME,MON,MON,MU-MON-04,U-MON-04,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-MON-005,RULE,MON-G05,,MON-G05,MON-G05,,SAME,MON,MON,MU-MON-05,U-MON-05,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-MON-006,RULE,MON-G06,,MON-G06,MON-G06,,SAME,MON,MON,MU-MON-06,U-MON-06,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,,EXCLUDED,MON-X01,,MON-X01,MON-X01,,EXCLUDED,MON,MON,,,,IDなし（OUT_OF_SCOPE。B4-07）,,,NOT_APPLICABLE（承認済みID割当ではない）
+,,,,B4,RL-TRS-001,RULE,TRS-G01,,TRS-G01,TRS-G01,,SAME,TRS,TRS,MU-TRS-01,U-TRS-01,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-TRS-002,RULE,TRS-G02,,TRS-G02,TRS-G02,,SAME,TRS,TRS,MU-TRS-02,U-TRS-02,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-TRS-003,RULE,TRS-G03,,TRS-G03,TRS-G03,,SAME,TRS,TRS,MU-TRS-03,U-TRS-03,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-TRS-004,RULE,TRS-G04,,TRS-G04,TRS-G04,,SAME,TRS,TRS,MU-TRS-04,U-TRS-04,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-TRS-005,RULE,TRS-G05,,TRS-G05,TRS-G05,,SAME,TRS,TRS,MU-TRS-05,U-TRS-05,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-TRS-006,RULE,TRS-G06,,TRS-G06,TRS-G06,,SAME,TRS,TRS,MU-TRS-06,U-TRS-06,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-TRS-007,RULE,TRS-G07,,TRS-G07,TRS-G07,,SAME,TRS,TRS,MU-TRS-07,U-TRS-07,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-TRS-008,RULE,TRS-G08,,TRS-G08,TRS-G08,,SAME,TRS,TRS,MU-TRS-08,U-TRS-08,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-TRS-009,RULE,TRS-G09,,TRS-G09,TRS-G09,,SAME,TRS,TRS,MU-TRS-09,U-TRS-09,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-TRS-010,RULE,TRS-G10,,TRS-G10,TRS-G10,,SAME,TRS,TRS,MU-TRS-10,U-TRS-10,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-DMG-001,RULE,DMG-G01,,DMG-G01,DMG-G01,,SAME,DMG,DMG,MU-DMG-01,U-DMG-01,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-DMG-002,RULE,DMG-G02-M1,,DMG-G02,DMG-G02,,SPLIT,DMG,DMG,MU-DMG-02,U-DMG-02,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-DMG-003,RULE,DMG-G02-G1,,DMG-G02,DMG-G02,,SPLIT,DMG,DMG,MU-DMG-02,U-DMG-02,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-DMG-004,RULE,DMG-G03,,DMG-G03,DMG-G03,,SAME,DMG,DMG,MU-DMG-02,U-DMG-02,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-DMG-005,RULE,DMG-G04a,,DMG-G04a,DMG-G04a,,SAME,DMG,DMG,MU-DMG-03,U-DMG-03,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-DMG-006,RULE,DMG-G04b,,DMG-G04b,DMG-G04b,,SAME,DMG,DMG,MU-DMG-03,U-DMG-03,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-DMG-007,RULE,DMG-G05-M1,,DMG-G05,DMG-G05,,SPLIT,DMG,DMG,MU-DMG-04,U-DMG-04,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-DMG-008,RULE,DMG-G05-G1,,DMG-G05,DMG-G05,,SPLIT,DMG,DMG,MU-DMG-04,U-DMG-04,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-DMG-009,RULE,DMG-G06,,DMG-G06,DMG-G06,,SAME,DMG,DMG,MU-DMG-05,U-DMG-05,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-DMG-010,RULE,DMG-G07a,,DMG-G07a,DMG-G07a,,SAME,DMG,DMG,MU-DMG-06,U-DMG-06,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-DMG-011,RULE,DMG-G07b,,DMG-G07b,DMG-G07b,,SAME,DMG,DMG,MU-DMG-06,U-DMG-06,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-DMG-012,RULE,DMG-G07c-M1,,DMG-G07c,DMG-G07c,,SPLIT,DMG,DMG,MU-DMG-07,U-DMG-07,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-DMG-013,RULE,DMG-G07c-G1,,DMG-G07c,DMG-G07c,,SPLIT,DMG,DMG,MU-DMG-07,U-DMG-07,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-DMG-014,RULE,DMG-G08a,,DMG-G08a,DMG-G08,,SAME,DMG,DMG,MU-DMG-08,U-DMG-08,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-ADV-017,RULE,DMG-G08b-M1,,DMG-G08b,DMG-G08,,SPLIT,DMG,ADV,MU-ADV-12,U-ADV-13,,APPROVED（B4-01体系・B4-05個別割当）,正本カテゴリで採番（B-3のIDカテゴリと異なる）,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RF-DMG-01,REFERENCE,DMG-G08b-R1,,DMG-G08b,DMG-G08,,REFERENCE_SPLIT,DMG,ADV,MU-ADV-12,U-ADV-13,RL-ADV-017,APPROVED（B4-01体系・B4-05個別割当）,参照の掲載側カテゴリで採番。参照先は別カテゴリ,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RF-DMG-02,REFERENCE,DMG-G08c,,DMG-G08c,DMG-G08,,REFERENCE,DMG,ADV,MU-ADV-10,U-ADV-10,RL-ADV-014,APPROVED（B4-01体系・B4-05個別割当）,参照の掲載側カテゴリで採番。参照先は別カテゴリ,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,,EXCLUDED,DMG-G09,,DMG-G09,DMG-G09,,EXCLUDED,DMG,DMG,,,,IDなし（OUT_OF_SCOPE。B4-07）,,,NOT_APPLICABLE（承認済みID割当ではない）
+,,,,B4,RL-CAM-001,RULE,CAM-G01-M1,,CAM-G01,CAM-G01,,SPLIT,CAM,CAM,MU-CAM-01,U-CAM-01,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CAM-002,RULE,CAM-G01-M2,,CAM-G01,CAM-G01,,SPLIT,CAM,CAM,MU-CAM-01,U-CAM-01,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CAM-003,RULE,CAM-G01-G1,,CAM-G01,CAM-G01,,SPLIT,CAM,CAM,MU-CAM-01,U-CAM-01,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CAM-004,RULE,CAM-G02a1-M1,,CAM-G02a1,CAM-G02a,,SPLIT,CAM,CAM,MU-CAM-02,U-CAM-02,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CAM-005,RULE,CAM-G02a1-G1,,CAM-G02a1,CAM-G02a,,SPLIT,CAM,CAM,MU-CAM-02,U-CAM-02,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CAM-006,RULE,CAM-G02a2,,CAM-G02a2,CAM-G02a,,SAME,CAM,CAM,MU-CAM-03,U-CAM-03,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CAM-007,RULE,CAM-G02a3,,CAM-G02a3,CAM-G02a,,SAME,CAM,CAM,MU-CAM-06,U-CAM-06,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CAM-008,RULE,CAM-G02b1-M1,,CAM-G02b1,CAM-G02b,,SPLIT,CAM,CAM,MU-CAM-04,U-CAM-04,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CAM-009,RULE,CAM-G02b1-G1,,CAM-G02b1,CAM-G02b,,SPLIT,CAM,CAM,MU-CAM-04,U-CAM-04,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CAM-010,RULE,CAM-G02b2,,CAM-G02b2,CAM-G02b,,SAME,CAM,CAM,MU-CAM-05,U-CAM-05,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CAM-011,RULE,CAM-G03,,CAM-G03,CAM-G03,,SAME,CAM,CAM,MU-CAM-06,U-CAM-06,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CAM-012,RULE,CAM-G04a,,CAM-G04a,CAM-G04a,,SAME,CAM,CAM,MU-CAM-07,U-CAM-07,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CAM-013,RULE,CAM-G04b,,CAM-G04b,CAM-G04b,,SAME,CAM,CAM,MU-CAM-08,U-CAM-08,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-CAM-014,RULE,CAM-G04c,,CAM-G04c,CAM-G04c,,SAME,CAM,CAM,MU-CAM-09,U-CAM-09,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-WAR-001,RULE,WAR-G01a,,WAR-G01a,WAR-G01a,,SAME,WAR,WAR,MU-WAR-01,U-WAR-01,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-WAR-002,RULE,WAR-G01b,,WAR-G01b,WAR-G01b,,SAME,WAR,WAR,MU-WAR-02,U-WAR-02,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-WAR-003,RULE,WAR-G02a,,WAR-G02a,WAR-G02a,,SAME,WAR,WAR,MU-WAR-03,U-WAR-03,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-WAR-004,RULE,WAR-G02b,,WAR-G02b,WAR-G02b,,SAME,WAR,WAR,MU-WAR-04,U-WAR-04,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-WAR-005,RULE,WAR-G02c,,WAR-G02c,WAR-G02c,,SAME,WAR,WAR,MU-WAR-05,U-WAR-05,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-WAR-006,RULE,WAR-G03a,,WAR-G03a,WAR-G03a,,SAME,WAR,WAR,MU-WAR-05,U-WAR-05,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-WAR-007,RULE,WAR-G03b,,WAR-G03b,WAR-G03b,,SAME,WAR,WAR,MU-WAR-07,U-WAR-07,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-WAR-008,RULE,WAR-G04a,,WAR-G04a,WAR-G04,,SAME,WAR,WAR,MU-WAR-06,U-WAR-06,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-WAR-009,RULE,WAR-G04b-M1,,WAR-G04b,WAR-G04,,SPLIT,WAR,WAR,MU-WAR-06,U-WAR-06,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-WAR-010,RULE,WAR-G04b-M2,,WAR-G04b,WAR-G04,,SPLIT,WAR,WAR,MU-WAR-07,U-WAR-07,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RF-WAR-01,REFERENCE,WAR-G05,,WAR-G05,WAR-G05,,REFERENCE,WAR,ADV,MU-ADV-10,U-ADV-10,RL-ADV-012,APPROVED（B4-01体系・B4-05個別割当）,参照の掲載側カテゴリで採番。参照先は別カテゴリ,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-WAR-011,RULE,WAR-G06a,,WAR-G06a,WAR-G06a,,SAME,WAR,WAR,MU-WAR-08,U-WAR-08,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-WAR-012,DEFERRED_NO_UNIT,WAR-G06b,,WAR-G06b,WAR-G06b,,SAME,WAR,WAR,,,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-GEN-001,RULE,GEN-G01,,,,,NEW_O10,GEN,GEN,MU-GEN-01,U-GEN-01,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-GEN-002,RULE,GEN-G02,,,,,NEW_O10,GEN,GEN,MU-GEN-01,U-GEN-01,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+,,,,B4,RL-GEN-003,RULE,GEN-G03,,,,,NEW_O10,GEN,GEN,MU-GEN-01,U-GEN-01,,APPROVED（B4-01体系・B4-05個別割当）,,,NOT_VERIFIED（B4-01/B4-05決定記録が現リポジトリに未配置との報告）
+CHR-T01,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CHR-R series.",A_B1;B4,,RETIRED,,,,,CHR-T01,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CHR-T02,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CHR-R series.",A_B1;B4,,RETIRED,,,,,CHR-T02,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CHR-T03,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CHR-R series.",A_B1;B4,,RETIRED,,,,,CHR-T03,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CHR-T04,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CHR-R series.",A_B1;B4,,RETIRED,,,,,CHR-T04,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CHR-T05,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CHR-R series.",A_B1;B4,,RETIRED,,,,,CHR-T05,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CHR-T06,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CHR-R series.",A_B1;B4,,RETIRED,,,,,CHR-T06,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CHR-T07,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CHR-R series.",A_B1;B4,,RETIRED,,,,,CHR-T07,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CHR-T08,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CHR-R series.",A_B1;B4,,RETIRED,,,,,CHR-T08,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CHR-T09,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CHR-R series.",A_B1;B4,,RETIRED,,,,,CHR-T09,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CHR-T10,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CHR-R series.",A_B1;B4,,RETIRED,,,,,CHR-T10,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CHR-T11,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CHR-R series.",A_B1;B4,,RETIRED,,,,,CHR-T11,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CHR-T12,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CHR-R series.",A_B1;B4,,RETIRED,,,,,CHR-T12,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CLS-T01,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CLS-R series.",A_B1;B4,,RETIRED,,,,,CLS-T01,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CLS-T02,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CLS-R series.",A_B1;B4,,RETIRED,,,,,CLS-T02,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CLS-T03,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CLS-R series.",A_B1;B4,,RETIRED,,,,,CLS-T03,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CLS-T04,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CLS-R series.",A_B1;B4,,RETIRED,,,,,CLS-T04,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CLS-T05,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CLS-R series.",A_B1;B4,,RETIRED,,,,,CLS-T05,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CLS-T06,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CLS-R series.",A_B1;B4,,RETIRED,,,,,CLS-T06,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CLS-T07,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CLS-R series.",A_B1;B4,,RETIRED,,,,,CLS-T07,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CLS-T08,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CLS-R series.",A_B1;B4,,RETIRED,,,,,CLS-T08,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CLS-T09,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CLS-R series.",A_B1;B4,,RETIRED,,,,,CLS-T09,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CLS-T10,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CLS-R series.",A_B1;B4,,RETIRED,,,,,CLS-T10,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CLS-T11,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CLS-R series.",A_B1;B4,,RETIRED,,,,,CLS-T11,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CLS-T12,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CLS-R series.",A_B1;B4,,RETIRED,,,,,CLS-T12,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CLS-T13,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CLS-R series.",A_B1;B4,,RETIRED,,,,,CLS-T13,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CLS-T14,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CLS-R series.",A_B1;B4,,RETIRED,,,,,CLS-T14,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CLS-T15,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CLS-R series.",A_B1;B4,,RETIRED,,,,,CLS-T15,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CLS-T16,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CLS-R series.",A_B1;B4,,RETIRED,,,,,CLS-T16,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CLS-T17,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CLS-R series.",A_B1;B4,,RETIRED,,,,,CLS-T17,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CLS-T18,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CLS-R series.",A_B1;B4,,RETIRED,,,,,CLS-T18,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CLS-T19,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CLS-R series.",A_B1;B4,,RETIRED,,,,,CLS-T19,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+CLS-T20,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the CLS-R series.",A_B1;B4,,RETIRED,,,,,CLS-T20,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+EQP-T01,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the EQP-R series.",A_B1;B4,,RETIRED,,,,,EQP-T01,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+EQP-T02,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the EQP-R series.",A_B1;B4,,RETIRED,,,,,EQP-T02,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+EQP-T03,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the EQP-R series.",A_B1;B4,,RETIRED,,,,,EQP-T03,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+EQP-T04,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the EQP-R series.",A_B1;B4,,RETIRED,,,,,EQP-T04,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+EQP-T05,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the EQP-R series.",A_B1;B4,,RETIRED,,,,,EQP-T05,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+EQP-T06,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the EQP-R series.",A_B1;B4,,RETIRED,,,,,EQP-T06,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+EQP-T07,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the EQP-R series.",A_B1;B4,,RETIRED,,,,,EQP-T07,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+EQP-T08,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the EQP-R series.",A_B1;B4,,RETIRED,,,,,EQP-T08,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+EQP-T09,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the EQP-R series.",A_B1;B4,,RETIRED,,,,,EQP-T09,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+EQP-T10,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the EQP-R series.",A_B1;B4,,RETIRED,,,,,EQP-T10,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+EQP-T11,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the EQP-R series.",A_B1;B4,,RETIRED,,,,,EQP-T11,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+EQP-T12,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the EQP-R series.",A_B1;B4,,RETIRED,,,,,EQP-T12,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+EQP-T13,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the EQP-R series.",A_B1;B4,,RETIRED,,,,,EQP-T13,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+EQP-T14,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the EQP-R series.",A_B1;B4,,RETIRED,,,,,EQP-T14,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+ADV-T01,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the ADV-R series.",A_B1;B4,,RETIRED,,,,,ADV-T01,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+ADV-T02,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the ADV-R series.",A_B1;B4,,RETIRED,,,,,ADV-T02,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+ADV-T03,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the ADV-R series.",A_B1;B4,,RETIRED,,,,,ADV-T03,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+ADV-T04,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the ADV-R series.",A_B1;B4,,RETIRED,,,,,ADV-T04,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+ADV-T05,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the ADV-R series.",A_B1;B4,,RETIRED,,,,,ADV-T05,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+ADV-T06,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the ADV-R series.",A_B1;B4,,RETIRED,,,,,ADV-T06,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+ADV-T07,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the ADV-R series.",A_B1;B4,,RETIRED,,,,,ADV-T07,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+ADV-T08,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the ADV-R series.",A_B1;B4,,RETIRED,,,,,ADV-T08,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+ADV-T10,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the ADV-R series.",A_B1;B4,,RETIRED,,,,,ADV-T10,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+ADV-T11,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the ADV-R series.",A_B1;B4,,RETIRED,,,,,ADV-T11,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+ADV-T12,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the ADV-R series.",A_B1;B4,,RETIRED,,,,,ADV-T12,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+ADV-T13,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the ADV-R series.",A_B1;B4,,RETIRED,,,,,ADV-T13,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+ADV-T14,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the ADV-R series.",A_B1;B4,,RETIRED,,,,,ADV-T14,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+ADV-T15,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the ADV-R series.",A_B1;B4,,RETIRED,,,,,ADV-T15,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+ADV-T16,,RETIRED_NO_MAPPING,"No original record found (repository, working tree, all Git refs). Content unknown; retired, not reused. Rule groups now covered by the ADV-R series.",A_B1;B4,,RETIRED,,,,,ADV-T16,,,,,,,廃番（内容不明。再利用禁止）,元記録なし。不要な規則だったという判断ではない,,NOT_APPLICABLE（承認済みID割当ではない）
+ADV-T09,ADV-R12,MAPPED,Content recorded in Stage B-1 inventory section B; mapped by content.,A_B1,,,,,,,,,,,,,,,,INTERMEDIATE_EDGE,NOT_APPLICABLE（承認済みID割当ではない）
+ADV-T17,ADV-R11,MAPPED,Content recorded in Stage B-1 inventory section B; mapped by content.,A_B1,,,,,,,,,,,,,,,,INTERMEDIATE_EDGE,NOT_APPLICABLE（承認済みID割当ではない）
+ADV-T18,ADV-R13,MAPPED,Content recorded in Stage B-1 inventory section B; mapped by content.,A_B1,,,,,,,,,,,,,,,,INTERMEDIATE_EDGE,NOT_APPLICABLE（承認済みID割当ではない）
+,CHR-R01,NEW_NO_PREDECESSOR,New ID for Stage A rule group (B5).,A_B1,,,,,,,,,,,,,,,,INTERMEDIATE_EDGE,NOT_APPLICABLE（承認済みID割当ではない）
+,CHR-R02,NEW_NO_PREDECESSOR,New ID for Stage A rule group (B6–B7).,A_B1,,,,,,,,,,,,,,,,NOT_VERIFIED,NOT_APPLICABLE（承認済みID割当ではない）
+,CHR-R03,NEW_NO_PREDECESSOR,New ID for Stage A rule group (B11).,A_B1,,,,,,,,,,,,,,,,INTERMEDIATE_EDGE,NOT_APPLICABLE（承認済みID割当ではない）
+,CHR-R04,NEW_NO_PREDECESSOR,New ID for Stage A rule group (B7、B11、B13).,A_B1,,,,,,,,,,,,,,,,INTERMEDIATE_EDGE,NOT_APPLICABLE（承認済みID割当ではない）
+,CHR-R05,NEW_NO_PREDECESSOR,New ID for Stage A rule group (B13).,A_B1,,,,,,,,,,,,,,,,INTERMEDIATE_EDGE,NOT_APPLICABLE（承認済みID割当ではない）
+,CLS-R01,NEW_NO_PREDECESSOR,New ID for Stage A rule group (B8–B10、X5–X8).,A_B1,,,,,,,,,,,,,,,,INTERMEDIATE_EDGE,NOT_APPLICABLE（承認済みID割当ではない）
+,CLS-R02,NEW_NO_PREDECESSOR,New ID for Stage A rule group (B8–B10、X5–X8).,A_B1,,,,,,,,,,,,,,,,INTERMEDIATE_EDGE,NOT_APPLICABLE（承認済みID割当ではない）
+,CLS-R03,NEW_NO_PREDECESSOR,New ID for Stage A rule group (B8–B10、X5–X8).,A_B1,,,,,,,,,,,,,,,,NOT_VERIFIED,NOT_APPLICABLE（承認済みID割当ではない）
+,CLS-R04,NEW_NO_PREDECESSOR,New ID for Stage A rule group (B7、B22、X22).,A_B1,,,,,,,,,,,,,,,,INTERMEDIATE_EDGE,NOT_APPLICABLE（承認済みID割当ではない）
+,CLS-R05,NEW_NO_PREDECESSOR,New ID for Stage A rule group (X5–X8).,A_B1,,,,,,,,,,,,,,,,NOT_VERIFIED,NOT_APPLICABLE（承認済みID割当ではない）
+,EQP-R01,NEW_NO_PREDECESSOR,New ID for Stage A rule group (B12、X9–X10).,A_B1,,,,,,,,,,,,,,,,NOT_VERIFIED,NOT_APPLICABLE（承認済みID割当ではない）
+,EQP-R02,NEW_NO_PREDECESSOR,New ID for Stage A rule group (B20).,A_B1,,,,,,,,,,,,,,,,INTERMEDIATE_EDGE,NOT_APPLICABLE（承認済みID割当ではない）
+,EQP-R03,NEW_NO_PREDECESSOR,New ID for Stage A rule group (X9–X10).,A_B1,,,,,,,,,,,,,,,,NOT_VERIFIED,NOT_APPLICABLE（承認済みID割当ではない）
+,EQP-R04,NEW_NO_PREDECESSOR,New ID for Stage A rule group (B48).,A_B1,,,,,,,,,,,,,,,,INTERMEDIATE_EDGE,NOT_APPLICABLE（承認済みID割当ではない）
+,ADV-R01,NEW_NO_PREDECESSOR,New ID for Stage A rule group (B19、B23).,A_B1,,,,,,,,,,,,,,,,INTERMEDIATE_EDGE,NOT_APPLICABLE（承認済みID割当ではない）
+,ADV-R02,NEW_NO_PREDECESSOR,New ID for Stage A rule group (B19–B20).,A_B1,,,,,,,,,,,,,,,,INTERMEDIATE_EDGE,NOT_APPLICABLE（承認済みID割当ではない）
+,ADV-R03,NEW_NO_PREDECESSOR,New ID for Stage A rule group (B21).,A_B1,,,,,,,,,,,,,,,,INTERMEDIATE_EDGE,NOT_APPLICABLE（承認済みID割当ではない）
+,ADV-R04,NEW_NO_PREDECESSOR,New ID for Stage A rule group (B21–B22).,A_B1,,,,,,,,,,,,,,,,INTERMEDIATE_EDGE,NOT_APPLICABLE（承認済みID割当ではない）
+,ADV-R05,NEW_NO_PREDECESSOR,New ID for Stage A rule group (B22).,A_B1,,,,,,,,,,,,,,,,INTERMEDIATE_EDGE,NOT_APPLICABLE（承認済みID割当ではない）
+,ADV-R06,NEW_NO_PREDECESSOR,New ID for Stage A rule group (B19、B25、X20).,A_B1,,,,,,,,,,,,,,,,INTERMEDIATE_EDGE,NOT_APPLICABLE（承認済みID割当ではない）
+,ADV-R07,NEW_NO_PREDECESSOR,New ID for Stage A rule group (X19–X20).,A_B1,,,,,,,,,,,,,,,,INTERMEDIATE_EDGE,NOT_APPLICABLE（承認済みID割当ではない）
+,ADV-R08,NEW_NO_PREDECESSOR,New ID for Stage A rule group (X20、X51、X56).,A_B1,,,,,,,,,,,,,,,,INTERMEDIATE_EDGE,NOT_APPLICABLE（承認済みID割当ではない）
+,ADV-R09,NEW_NO_PREDECESSOR,New ID for Stage A rule group (X51、B60、X63).,A_B1,,,,,,,,,,,,,,,,INTERMEDIATE_EDGE,NOT_APPLICABLE（承認済みID割当ではない）
+,ADV-R10,NEW_NO_PREDECESSOR,New ID for Stage A rule group (B21、X21–X22).,A_B1,,,,,,,,,,,,,,,,INTERMEDIATE_EDGE,NOT_APPLICABLE（承認済みID割当ではない）

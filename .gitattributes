@@ -1,0 +1,36 @@
+# Normalize text files to LF in the repository and working tree.
+* text=auto eol=lf
+
+# Keep SVG as diffable text.
+*.svg text eol=lf
+
+# Windows batch files require CRLF.
+*.bat text eol=crlf
+
+# Explicitly mark common binary assets.
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.avif binary
+*.tif binary
+*.tiff binary
+*.ico binary
+*.psd binary
+*.ai binary
+*.eps binary
+*.odt binary
+*.docx binary
+*.pptx binary
+*.xlsx binary
+*.epub binary
+*.zip binary
+*.7z binary
+*.ttf binary
+*.otf binary
+*.ttc binary
+*.eot binary
+*.woff binary
+*.woff2 binary

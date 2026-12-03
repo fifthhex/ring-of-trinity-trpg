@@ -1,0 +1,5 @@
+race,save_growth_cap,death_poison,paralysis_petrification,dragon_breath,wands,spells
+human,14,0,0,0,0,0
+elf,10,0,0,0,0,2
+dwarf,12,4,4,4,4,4
+halfling,8,4,4,3,4,4

@@ -1,0 +1,56 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Node.js and JavaScript tooling
+node_modules/
+.npm/
+.pnpm-store/
+*.tsbuildinfo
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Build and temporary output
+/dist/
+/build/
+/.cache/
+/tmp/
+/temp/
+/reference-audit/
+*.log
+
+# Local reference materials not cleared for public redistribution.
+# Track only the folder placeholders.
+/references/**
+!/references/**/
+!/references/**/.gitkeep
+
+# Vivliostyle / browser automation caches
+.vivliostyle/
+.playwright/
+
+# Note: Do not ignore source manuscripts, licensed assets, or lockfiles.
+
+# RoT local-only audit issues (never commit)
+/docs/issues/

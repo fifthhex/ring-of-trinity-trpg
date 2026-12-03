@@ -1,0 +1,20 @@
+# Ring of Trinity RPG — License Guide
+
+Ring of Trinity RPG (RoT; リング・オブ・トリニティTRPG) is a mixed-license project. **No single license applies to the entire repository.** This guide identifies the applicable licenses and directs readers to the documents governing independent publication and reserved assets.
+
+| Material | License or rights | Further information |
+| --- | --- | --- |
+| D&D System Reference Document 5.2.1-derived material | CC BY 4.0, Wizards of the Coast LLC | [SRD attribution](licenses/SRD-ATTRIBUTION.md) |
+| Original RoT text, tables, game data, and operational documents (excluding logos and illustrations) | CC BY-SA 4.0 | [Open Publishing](OPEN-PUBLISHING.md) |
+| Original RoT program code and configuration files | MIT | [MIT license](licenses/MIT.txt) |
+| Official RoT logo and FifthHex logo (both lettering and graphic elements) | Copyright FifthHex; all rights reserved | [Reserved assets](licenses/ASSETS.md) |
+| Commissioned artwork | Copyright Mifune Asato (御船麻砥); separate permission required | [Reserved assets](licenses/ASSETS.md) |
+| Fonts, icons, dependencies, and other third-party components | Individual upstream terms | [Third-party register](licenses/THIRD-PARTY.md) |
+
+**Creative Commons license texts:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode) and [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode). The applicable terms govern; this overview does not modify them. Original RoT contributions may be licensed under CC BY-SA 4.0 without replacing the CC BY 4.0 terms governing SRD-derived material. Preserve all required attribution and notices.
+
+**For independent publishers:** Read [OPEN-PUBLISHING.md](OPEN-PUBLISHING.md) (or [日本語版](OPEN-PUBLISHING.ja.md)) **before choosing a title, logo, or cover design**. Open rules may be republished under their licenses; official logos and misleading claims of official RoT affiliation are not authorized. This branding policy is distinct from the copyright license and does not add restrictions to CC-licensed content.
+
+**Authoritative policy language:** The **Japanese version**, [LICENSE.ja.md](LICENSE.ja.md), is authoritative for the project’s licensing guidance and publishing policy. This English version is a reference translation. In case of a discrepancy between project-policy language versions, follow the Japanese version and report the discrepancy to FifthHex. The legal terms of CC BY 4.0, CC BY-SA 4.0, MIT, and other applicable licenses remain governed by their respective official license texts.
+
+**Classification by content type:** The applicable license is determined by the type of content, not by file path, directory, or extension. FifthHex reserves all rights in the logos, including both their lettering and graphic elements, and the commissioned illustrations are the work of Mifune Asato (御船麻砥); neither is included in the CC BY-SA 4.0 or MIT grants. All other original RoT text, tables, and game data, including operational documents such as the README, AGENTS, CONTRIBUTING, editorial guides, decision records, and audit reports, are licensed under CC BY-SA 4.0; original RoT program code and configuration files (such as `.gitignore` and `.gitattributes`) are licensed under the MIT License. Classify **game mechanics, statistics, stat blocks, tables, and rule content as game content regardless of Markdown, JSON, YAML, or other serialization**, and do not treat them as code merely because a program reads them. The program logic implementing tools or builds is code. Where one file or deliverable contains several content types, each part follows the terms for its type. The project does not maintain a path-to-license map. SRD 5.2.1-derived material keeps CC BY 4.0 and its prescribed attribution. Standard license texts, prescribed attribution statements, and other third-party works are not treated as original RoT CC BY-SA 4.0 material. Releasing original RoT content under CC BY-SA 4.0 neither acquires nor sublicenses rights in third-party material. Do not publish material whose rights cannot be established.

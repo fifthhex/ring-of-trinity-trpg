@@ -1,0 +1,10 @@
+build_id,race,class_1,class_2,max_level,scope
+human_fighter,human,fighter,,14,bx
+human_cleric,human,cleric,,14,bx
+human_magic_user,human,magic_user,,14,bx
+human_thief,human,thief,,14,bx
+dwarf_fighter,dwarf,fighter,,12,bx
+elf_fighter_magic_user,elf,fighter,magic_user,10,bx
+halfling_fighter,halfling,fighter,,8,bx
+elf_thief_magic_user,elf,thief,magic_user,10,extension
+halfling_thief,halfling,thief,,8,extension
