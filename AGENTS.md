@@ -66,14 +66,13 @@ Official logos, artwork, trademarks, and claims of official endorsement are sepa
 
 The owner rewrites this section whenever priorities change. It states only the direction in force now; it is not a log or a progress tracker. When it conflicts with a general instinct to be thorough, follow this section. It does not override Section 0 or the licensing, provenance, and Git rules.
 
-- **Current phase:** Public-safe (minimum).
-- **Objective:** Bring the v2 Content MD and Manuscript MD to a state that is safe to publish, so that DTP and VFM editing can begin.
-- **Priority:** Fix only what is wrong for publication: changed rule meaning, values, conditions, or logical connectives (and, or, not); gaps that make play impossible; rights, public-information, and provenance problems; and text that is a recognizable translation or paraphrase of a source sentence or paragraph.
-- **Done when:** Every open issue in the categories above is resolved and its fix passes a diff re-check. Stop there.
-- **Not now:** Choice, number, or order of examples; structure; readability; style; and other improvements. Do not file, propose, or pursue them in this phase.
-- **Next phase:** Improvement. The owner switches to it after DTP and VFM editing begin. Improvement work targets the VFM; Content MD and Manuscript MD are then checked only for preserved meaning.
+- **Current phase:** Editing and DTP.
+- **Objective:** Finish editing the VFM and DTP, and produce the PDF. This is the top priority until the phase changes.
+- **Priority:** Owner-directed VFM edits, the VFM notation policy (`docs/decisions/2026-12-03-vfm-notation-policy.md`), typesetting, and PDF build work. Fix problems that block the PDF or publication safety.
+- **Not now:** The improvement loop, routine independent audits of Content MD, Manuscript MD, or VFM, and changes to Source, Content, or Manuscript MD for wording or notation. Do not file, propose, or pursue them in this phase unless the owner asks.
+- **Next phase:** Improvement. The owner expects to switch to it around February 2027, once editing and DTP settle. Improvement work then targets the VFM; Content MD and Manuscript MD are checked only for preserved meaning.
 
-At the start of any audit, fix, or review task, state the phase you are applying. At the end, report it in the first line. In the public-safe phase, say that improvement was out of scope, and never report a lack of findings as a lack of room for improvement.
+At the start of any audit, fix, or review task, state the phase you are applying. At the end, report it in the first line. Say which kinds of work were out of scope for the phase, and never report a lack of findings as a lack of room for improvement.
 
 ## 2. Rules Design Principles
 
