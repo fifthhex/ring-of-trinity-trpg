@@ -521,7 +521,7 @@ Address obsolete references before Pass 1. From Pass 3 onward, switch references
 
 Removing obsolete references does not establish independent provenance. Before each integration of `work` into `main`, audit the final contents and all history that would become reachable from `main` through that integration, applying the integration rules in Section 7. Before the first GitHub publication and before each subsequent push, perform the separate pre-publication audit in Section 7. Passing an integration audit does not satisfy the pre-publication audit.
 
-Project instructions are written in English. The primary RoT game manuscripts are written in Japanese.
+Project instructions are written in English. The primary RoT game manuscripts are written in Japanese. Agents reply in the language in which the question was asked.
 
 Except for the Japanese-authoritative licensing and publishing-policy documents identified in Section 5, do not assume an authoritative language or precedence for future translations unless that policy has been explicitly established.
 
