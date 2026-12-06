@@ -2,6 +2,8 @@
 
 日本語のREADMEは[こちら（README.ja.md）](README.ja.md)。
 
+英語版は2027年秋頃にリリースする予定である。
+
 ## Rulebook (Japanese) / ルールブック（日本語）
 
 1. [序章 (Introduction)](proofs/ja/rulebook/2010_introduction.md)

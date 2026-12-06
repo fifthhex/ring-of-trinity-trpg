@@ -2,6 +2,8 @@
 
 The English README is [here (README.md)](README.md).
 
+The English edition is planned for release around fall 2027.
+
 ## Rulebook (Japanese) / ルールブック（日本語）
 
 1. [序章 (Introduction)](proofs/ja/rulebook/2010_introduction.md)

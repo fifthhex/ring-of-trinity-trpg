@@ -324,6 +324,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ラージ |
 | タイプ | モンスター |
+| 知力 | 2 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-owl-bear">[RoT] 兆候</h4>
 
@@ -367,6 +369,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | スモール |
 | タイプ | ローライフ |
+| 知力 | 0 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-yellow-mold">[RoT] 胞子を吹き出す判定の時点</h4>
 
@@ -428,6 +432,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +3 |
 | 大きさ | ラージ |
 | タイプ | コンジュレーション |
+| 知力 | 11 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-invisible-stalker">[RoT] 兆候</h4>
 
@@ -472,6 +478,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -3 |
 | 大きさ | ミディアム（タイニーの群れ） |
 | タイプ | ローライフ |
+| 知力 | 0 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-insect-swarms">[RoT] 群れのHDと経験点</h4>
 
@@ -519,6 +527,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 | -1 |
 | 大きさ | ミディアム | ラージ |
 | タイプ | アニマル | アニマル |
+| 知力 | 2 | 4 |
+| レアリティ | Common | Rare |
 
 <h4 class="ms-monster-wolf">[RoT] 兆候</h4>
 
@@ -562,6 +572,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +1 |
 | 大きさ | ヒュージ |
 | タイプ | アニマル |
+| 知力 | 2 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-elephant">[RoT] 兆候</h4>
 
@@ -603,6 +615,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +1 |
 | 大きさ | ラージ |
 | タイプ | ヒューマノイド |
+| 知力 | 6 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-ogre">[RoT] 兆候</h4>
 
@@ -644,6 +658,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ラージ |
 | タイプ | ローライフ |
+| 知力 | 0 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-ochre-jelly">[RoT] 小型個体への武器と電撃</h4>
 
@@ -709,6 +725,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | ヒューマノイド |
+| 知力 | 7 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-orc">[RoT] 兆候</h4>
 
@@ -749,6 +767,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +3 |
 | 大きさ | ミディアム |
 | タイプ | モンスター |
+| 知力 | 5 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-gargoyle">[RoT] 兆候</h4>
 
@@ -796,6 +816,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ラージ |
 | タイプ | ローライフ |
+| 知力 | 0 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-caecilia">[RoT] 兆候</h4>
 
@@ -836,6 +858,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +3 |
 | 大きさ | ラージ |
 | タイプ | モンスター |
+| 知力 | 6 |
+| レアリティ | Very Rare |
 
 <h4 class="ms-monster-chimera">[RoT] 火の息を使い切った後の攻撃</h4>
 
@@ -888,6 +912,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ラージ |
 | タイプ | アニマル |
+| 知力 | 2 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-camel">[RoT] 荷重による減速</h4>
 
@@ -939,6 +965,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | タイニー |
 | タイプ | ローライフ |
+| 知力 | 0 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-killer-bee">[RoT] 兆候</h4>
 
@@ -989,6 +1017,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | アンデッド |
+| 知力 | 3 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-ghoul">[RoT] 兆候</h4>
 
@@ -1033,6 +1063,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ラージ |
 | タイプ | ローライフ |
+| 知力 | 0 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-green-slime">[RoT] キュア・ディジーズによる除去</h4>
 
@@ -1078,6 +1110,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +1 |
 | 大きさ | ラージ |
 | タイプ | モンスター |
+| 知力 | 2 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-griffon">[RoT] 兆候</h4>
 
@@ -1120,6 +1154,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | ローライフ |
+| 知力 | 0 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-gray-ooze">[RoT] 魔法の鎧に覆われた箇所への付着</h4>
 
@@ -1173,6 +1209,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 | -1 | -1 | -1 | +1 |
 | 大きさ | ミディアム | ミディアム | ラージ | ラージ | ラージ |
 | タイプ | アニマル | アニマル | アニマル | アニマル | アニマル |
+| 知力 | 2 | 2 | 2 | 2 | 2 |
+| レアリティ | Common | Common | Common | Common | Very Rare |
 
 <h4 class="ms-monster-cat-great">[RoT] 兆候</h4>
 
@@ -1217,6 +1255,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 | -1 | +3 |
 | 大きさ | ラージ | ラージ | ヒュージ |
 | タイプ | アニマル | アニマル | アニマル |
+| 知力 | 2 | 2 | 2 |
+| レアリティ | Common | Common | Rare |
 
 <h4 class="ms-monster-crocodile">[RoT] 兆候</h4>
 
@@ -1266,6 +1306,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | スモール |
 | タイプ | ローライフ |
+| 知力 | 0 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-cave-locust">[RoT] 兆候</h4>
 
@@ -1314,6 +1356,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +1 |
 | 大きさ | ラージ |
 | タイプ | モンスター |
+| 知力 | 10 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-centaur">[RoT] 兆候</h4>
 
@@ -1366,6 +1410,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 | +1 | +1 | +5 |
 | 大きさ | ミディアム | ラージ | ラージ | ラージ |
 | タイプ | コンジュレーション | コンジュレーション | コンジュレーション | コンジュレーション |
+| 知力 | 4 | 4 | 4 | 4 |
+| レアリティ | Rare | Rare | Rare | Rare |
 | 身長 | ― | ― | ― | 16'（4.9m） |
 
 <h4 class="ms-monster-golem">[RoT] エンチャンテッド・モンスター</h4>
@@ -1410,6 +1456,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +1 |
 | 大きさ | スモール |
 | タイプ | モンスター |
+| 知力 | 2 |
+| レアリティ | Very Rare |
 
 <h4 class="ms-monster-cockatrice">[RoT] 兆候</h4>
 
@@ -1468,6 +1516,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -3 |
 | 大きさ | スモール |
 | タイプ | ヒューマノイド |
+| 知力 | 9 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-goblin">[RoT] 兆候</h4>
 
@@ -1513,6 +1563,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -3 |
 | 大きさ | スモール |
 | タイプ | ヒューマノイド |
+| 知力 | 9 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-kobold">[RoT] 兆候</h4>
 
@@ -1553,6 +1605,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +3 |
 | 大きさ | ラージ |
 | タイプ | モンスター |
+| 知力 | 1 |
+| レアリティ | Very Rare |
 
 <h4 class="ms-monster-gorgon">[RoT] 兆候</h4>
 
@@ -1606,6 +1660,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +7 |
 | 大きさ | ヒュージ |
 | タイプ | ヒューマノイド |
+| 知力 | 9 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-cyclops">[RoT] 兆候</h4>
 
@@ -1649,6 +1705,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | 体長 | ― | 18〜24'（5.5〜7.3m） |
 | 大きさ | ラージ | ラージ |
 | タイプ | コンジュレーション | コンジュレーション |
+| 知力 | 1 | 1 |
+| レアリティ | Very Rare | Very Rare |
 
 <h4 class="ms-monster-salamander">[RoT] 兆候</h4>
 
@@ -1705,6 +1763,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +3 | +3 | +5 | +5 | +5 | +7 |
 | 大きさ | ヒュージ | ヒュージ | ヒュージ | ヒュージ | ヒュージ | ヒュージ |
 | タイプ | ヒューマノイド | ヒューマノイド | ヒューマノイド | ヒューマノイド | ヒューマノイド | ヒューマノイド |
+| 知力 | 7 | 10 | 14 | 13 | 16 | 18 |
+| レアリティ | Common | Rare | Rare | Rare | Rare | Rare |
 
 <h4 class="ms-monster-giant">[RoT] 兆候</h4>
 
@@ -1748,6 +1808,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | アニマル |
+| 知力 | 2 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-weasel-giant">[RoT] 吸血の開始</h4>
 
@@ -1790,6 +1852,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | アニマル |
+| 知力 | 2 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-crab-giant">[RoT] 兆候</h4>
 
@@ -1837,6 +1901,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | スモール |
 | タイプ | アニマル |
+| 知力 | 2 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-shrew-giant">[RoT] 2回の噛みつきの行動順</h4>
 
@@ -1886,6 +1952,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | ローライフ |
+| 知力 | 0 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-scorpion-giant">[RoT] はさみの拘束と針の命中</h4>
 
@@ -1942,6 +2010,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 | -1 | -1 |
 | 大きさ | ミディアム | ミディアム | ラージ |
 | タイプ | ローライフ | ローライフ | ローライフ |
+| 知力 | 0 | 0 | 0 |
+| レアリティ | Rare | Rare | Rare |
 
 <h4 class="ms-monster-spider-giant">[RoT] タランテラの踊りの持続</h4>
 
@@ -1989,6 +2059,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -3 |
 | 大きさ | スモール |
 | タイプ | ローライフ |
+| 知力 | 0 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-centipede-giant">[RoT] 兆候</h4>
 
@@ -2033,6 +2105,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | アニマル |
+| 知力 | 2 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-toad-giant">[RoT] 丸呑みにできる大きさ</h4>
 
@@ -2080,6 +2154,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 | -1 | -1 |
 | 大きさ | スモール | ミディアム | ミディアム |
 | タイプ | ローライフ | ローライフ | ローライフ |
+| 知力 | 0 | 0 | 0 |
+| レアリティ | Common | Common | Common |
 
 <h4 class="ms-monster-beetle-giant">[RoT] オイル・ビートルが油を吹く時点</h4>
 
@@ -2123,6 +2199,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | スモール |
 | タイプ | アニマル |
+| 知力 | 2 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-ferret-giant">[RoT] 兆候</h4>
 
@@ -2166,6 +2244,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | ローライフ |
+| 知力 | 0 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-leech-giant">[RoT] 兆候</h4>
 
@@ -2214,6 +2294,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 | -1 | -1 | +1 |
 | 大きさ | ミディアム | ミディアム | ラージ | ラージ |
 | タイプ | アニマル | アニマル | アニマル | アニマル |
+| 知力 | 2 | 2 | 2 | 2 |
+| レアリティ | Common | Common | Common | Common |
 
 <h4 class="ms-monster-lizards-giant">[RoT] 兆候</h4>
 
@@ -2254,6 +2336,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | モンスター |
+| 知力 | 4 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-shadow">[RoT] 筋力の回復</h4>
 
@@ -2298,6 +2382,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | ローライフ |
+| 知力 | 0 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-shrieker">[RoT] 叫び出す条件</h4>
 
@@ -2342,6 +2428,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | アンデッド |
+| 知力 | 1 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-skeleton">[RoT] 兆候</h4>
 
@@ -2383,6 +2471,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | タイニー |
 | タイプ | モンスター |
+| 知力 | 1 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-stirge">[RoT] 吸血の開始</h4>
 
@@ -2423,6 +2513,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +1 |
 | 大きさ | ラージ |
 | タイプ | アニマル |
+| 知力 | 1〜3 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-stegosaurus">[RoT] 兆候</h4>
 
@@ -2475,6 +2567,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 | -1 | -1 | -1 | -1 |
 | 大きさ | タイニー | タイニー | ミディアム | ミディアム | ラージ |
 | タイプ | アニマル | アニマル | アニマル | アニマル | アニマル |
+| 知力 | 2 | 2 | 2 | 2 | 2 |
+| レアリティ | Common | Common | Common | Common | Common |
 
 <h4 class="ms-monster-snake">[RoT] 兆候</h4>
 
@@ -2517,6 +2611,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +1 |
 | 大きさ | ミディアム |
 | タイプ | アンデッド |
+| 知力 | 8 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-spectre">[RoT] 兆候</h4>
 
@@ -2562,6 +2658,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ラージ |
 | タイプ | ローライフ |
+| 知力 | 0 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-gelatinous-cube">[RoT] 兆候</h4>
 
@@ -2606,6 +2704,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | アンデッド |
+| 知力 | 1 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-zombie">[RoT] ゾンビの攻撃順</h4>
 
@@ -2647,6 +2747,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +1 |
 | 大きさ | ヒュージ |
 | タイプ | アニマル |
+| 知力 | 1 |
+| レアリティ | Very Rare |
 
 <h4 class="ms-monster-titanothere">[RoT] 兆候</h4>
 
@@ -2693,6 +2795,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +5 |
 | 大きさ | ヒュージ |
 | タイプ | アニマル |
+| 知力 | 2 |
+| レアリティ | Very Rare |
 
 <h4 class="ms-monster-tyrannosaurus-rex">[RoT] 兆候</h4>
 
@@ -2738,6 +2842,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +5 |
 | 大きさ | ミディアム |
 | タイプ | モンスター |
+| 知力 | 9 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-doppleganger">[RoT] 兆候</h4>
 
@@ -2781,6 +2887,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | ローライフ |
+| 知力 | 1 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-driver-ant">[RoT] 兆候</h4>
 
@@ -2823,6 +2931,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +1 |
 | 大きさ | ヒュージ |
 | タイプ | アニマル |
+| 知力 | 2 |
+| レアリティ | Very Rare |
 
 <h4 class="ms-monster-triceratops">[RoT] 最初に攻撃するときの突撃</h4>
 
@@ -2870,6 +2980,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +3 |
 | 大きさ | ヒュージ |
 | タイプ | モンスター |
+| 知力 | 11 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-treant">[RoT] 木が動きを止める条件</h4>
 
@@ -2914,6 +3026,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアムまたはスモール |
 | タイプ | ヒューマノイド |
+| 知力 | 11 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-trader">[RoT] 兆候</h4>
 
@@ -2962,6 +3076,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +1 |
 | 大きさ | ラージ |
 | タイプ | ヒューマノイド |
+| 知力 | 6 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-troll">[RoT] 再生の上限と復帰できる条件</h4>
 
@@ -3012,6 +3128,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | ヒューマノイド |
+| 知力 | 10 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-troglodyte">[RoT] 悪臭に対するセーブの時点</h4>
 
@@ -3067,6 +3185,8 @@ HDが21を超えるときは、超えたHD1ごとに、基本XPと星印1つの�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 通常のネアンデルタールの大きさ | ミディアム |
 | タイプ | ヒューマノイド |
+| 知力 | 7 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-neanderthal-caveman">[RoT] 兆候</h4>
 
@@ -3107,6 +3227,8 @@ HPは1〜4で、その人の職業、健康状態、年齢に応じて定まる�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -3 |
 | 大きさ | ミディアムまたはスモール |
 | タイプ | ヒューマノイド |
+| 知力 | 10 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-normal-human">[RoT] 兆候</h4>
 
@@ -3161,6 +3283,8 @@ HPは1〜4で、その人の職業、健康状態、年齢に応じて定まる�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +3 |
 | 大きさ | スモール |
 | タイプ | ヒューマノイド |
+| 知力 | 11 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-gnome">[RoT] 兆候</h4>
 
@@ -3201,6 +3325,8 @@ HPは1〜4で、その人の職業、健康状態、年齢に応じて定まる�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | ヒューマノイド |
+| 知力 | 7 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-gnoll">[RoT] 兆候</h4>
 
@@ -3243,6 +3369,8 @@ HPは1〜4で、その人の職業、健康状態、年齢に応じて定まる�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアムまたはスモール |
 | タイプ | ヒューマノイド |
+| 知力 | 9 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-berserker">[RoT] 兆候</h4>
 
@@ -3289,6 +3417,8 @@ HPは1〜4で、その人の職業、健康状態、年齢に応じて定まる�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | モンスター |
+| 知力 | 7 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-harpy">[RoT] 兆候</h4>
 
@@ -3335,6 +3465,8 @@ HPは1〜4で、その人の職業、健康状態、年齢に応じて定まる�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +3 |
 | 大きさ | ガルガンチュアン |
 | タイプ | ローライフ |
+| 知力 | 0 |
+| レアリティ | Very Rare |
 
 <h4 class="ms-monster-purple-worm">[RoT] 丸呑みの命中判定</h4>
 
@@ -3380,6 +3512,8 @@ HPは1〜4で、その人の職業、健康状態、年齢に応じて定まる�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | ヒューマノイド |
+| 知力 | 7 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-bugbear">[RoT] 兆候</h4>
 
@@ -3430,6 +3564,8 @@ HPは1〜4で、その人の職業、健康状態、年齢に応じて定まる�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +1 |
 | 大きさ | ミディアム |
 | タイプ | モンスター |
+| 知力 | 2 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-basilisk">[RoT] 鏡に映った自分の視線</h4>
 
@@ -3482,6 +3618,8 @@ HPは1〜4で、その人の職業、健康状態、年齢に応じて定まる�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -3 | -1 |
 | 大きさ | タイニー | ラージ |
 | タイプ | アニマル | アニマル |
+| 知力 | 2 | 2 |
+| レアリティ | Common | Common |
 
 <h4 class="ms-monster-bat">[RoT] ノーマル・バットの混乱が終わる条件</h4>
 
@@ -3543,6 +3681,8 @@ HPは1〜4で、その人の職業、健康状態、年齢に応じて定まる�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | ±0 |
 | 大きさ | スモール |
 | タイプ | ヒューマノイド |
+| 知力 | 14 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-pixie">[RoT] ピクシーが見える相手の攻撃</h4>
 
@@ -3583,6 +3723,8 @@ HPは1〜4で、その人の職業、健康状態、年齢に応じて定まる�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ラージ |
 | タイプ | モンスター |
+| 知力 | 3 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-hippogriff">[RoT] 兆候</h4>
 
@@ -3627,6 +3769,8 @@ HDは首の本数と同じで、HPはつねにHD×8点である。セーブは�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +1 | +1 | +3 | +3 | +3 | +5 | +5 | +5 |
 | 大きさ | ラージ | ラージ | ラージ | ラージ | ヒュージ | ヒュージ | ヒュージ | ヒュージ |
 | タイプ | モンスター | モンスター | モンスター | モンスター | モンスター | モンスター | モンスター | モンスター |
+| 知力 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 |
+| レアリティ | Rare | Rare | Rare | Rare | Rare | Rare | Rare | Rare |
 
 <h4 class="ms-monster-hydra">[RoT] 兆候</h4>
 
@@ -3671,6 +3815,8 @@ HDは首の本数と同じで、HPはつねにHD×8点である。セーブは�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 | -1 |
 | 大きさ | スモール | ミディアム |
 | タイプ | アニマル | アニマル |
+| 知力 | 2 | 2 |
+| レアリティ | Very Rare | Very Rare |
 
 <h4 class="ms-monster-pterodactyl">[RoT] 噛みつきの回数</h4>
 
@@ -3720,6 +3866,8 @@ HDは首の本数と同じで、HPはつねにHD×8点である。セーブは�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +1 |
 | 大きさ | ラージ |
 | タイプ | ローライフ |
+| 知力 | 0 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-black-pudding">[RoT] 分裂後の本体</h4>
 
@@ -3775,6 +3923,8 @@ HDは首の本数と同じで、HPはつねにHD×8点である。セーブは�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +1 |
 | 大きさ | ミディアム |
 | タイプ | モンスター |
+| 知力 | 9 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-blink-dog">[RoT] 兆候</h4>
 
@@ -3828,6 +3978,8 @@ HDは首の本数と同じで、HPはつねにHD×8点である。セーブは�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 | -1 | -1 | -1 |
 | 大きさ | ミディアム | ラージ | ラージ | ラージ |
 | タイプ | アニマル | アニマル | アニマル | アニマル |
+| 知力 | 2 | 2 | 2 | 2 |
+| レアリティ | Common | Common | Rare | Very Rare |
 
 <h4 class="ms-monster-bear">[RoT] 兆候</h4>
 
@@ -3868,6 +4020,8 @@ HDは首の本数と同じで、HPはつねにHD×8点である。セーブは�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ラージ |
 | タイプ | モンスター |
+| 知力 | 4 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-pegasus">[RoT] 兆候</h4>
 
@@ -3910,6 +4064,8 @@ HDは首の本数と同じで、HPはつねにHD×8点である。セーブは�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | アニマル |
+| 知力 | 2 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-boar">[RoT] 兆候</h4>
 
@@ -3956,6 +4112,8 @@ HDは首の本数と同じで、HPはつねにHD×8点である。セーブは�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -3 | -1 |
 | 大きさ | タイニー | ミディアム |
 | タイプ | アニマル | アニマル |
+| 知力 | 2 | 3 |
+| レアリティ | Common | Common |
 
 <h4 class="ms-monster-hawk">[RoT] 兆候</h4>
 
@@ -4007,6 +4165,8 @@ HDは首の本数と同じで、HPはつねにHD×8点である。セーブは�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 | -1 | -1 |
 | 大きさ | ラージ | ラージ | ラージ |
 | タイプ | アニマル | アニマル | アニマル |
+| 知力 | 2 | 2 | 2 |
+| レアリティ | Common | Common | Common |
 
 <h4 class="ms-monster-horse">[RoT] 兆候</h4>
 
@@ -4053,6 +4213,8 @@ HDは首の本数と同じで、HPはつねにHD×8点である。セーブは�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | ヒューマノイド |
+| 知力 | 10 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-hobgoblin">[RoT] 兆候</h4>
 
@@ -4093,6 +4255,8 @@ HDは首の本数と同じで、HPはつねにHD×8点である。セーブは�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | アニマル |
+| 知力 | 2 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-ape-white">[RoT] 兆候</h4>
 
@@ -4136,6 +4300,8 @@ HDは首の本数と同じで、HPはつねにHD×8点である。セーブは�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +3 |
 | 大きさ | ヒュージ |
 | タイプ | アニマル |
+| 知力 | 2 |
+| レアリティ | Very Rare |
 
 <h4 class="ms-monster-mastodon">[RoT] 兆候</h4>
 
@@ -4186,6 +4352,8 @@ HDは首の本数と同じで、HPはつねにHD×8点である。セーブは�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +1 |
 | 大きさ | ミディアムまたはスモール |
 | タイプ | アンデッド |
+| 知力 | 6 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-mummy">[RoT] 兆候</h4>
 
@@ -4234,6 +4402,8 @@ HDは首の本数と同じで、HPはつねにHD×8点である。セーブは�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +1 |
 | 大きさ | ラージ |
 | タイプ | モンスター |
+| 知力 | 3 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-manticore">[RoT] 残り1〜5本のとげ</h4>
 
@@ -4289,6 +4459,8 @@ GMは、とげの命中をどう判定するかを決める。次の3通りが�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +1 |
 | 大きさ | ラージ |
 | タイプ | モンスター |
+| 知力 | 5 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-minotaur">[RoT] 兆候</h4>
 
@@ -4329,6 +4501,8 @@ GMは、とげの命中をどう判定するかを決める。次の3通りが�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -3 |
 | 大きさ | ミディアム |
 | タイプ | アニマル |
+| 知力 | 2 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-mule">[RoT] 兆候</h4>
 
@@ -4375,6 +4549,8 @@ GMは、とげの命中をどう判定するかを決める。次の3通りが�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +1 |
 | 大きさ | ミディアム |
 | タイプ | モンスター |
+| 知力 | 9 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-medusa">[RoT] 兆候</h4>
 
@@ -4417,6 +4593,8 @@ GMは、とげの命中をどう判定するかを決める。次の3通りが�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +3 |
 | 大きさ | ラージ |
 | タイプ | モンスター |
+| 知力 | 4 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-unicorn">[RoT] 兆候</h4>
 
@@ -4460,6 +4638,8 @@ GMは、とげの命中をどう判定するかを決める。次の3通りが�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 | +1 |
 | 大きさ | ラージ | ラージ |
 | タイプ | アニマル | アニマル |
+| 知力 | 2 | 2 |
+| レアリティ | Rare | Very Rare |
 
 <h4 class="ms-monster-rhinoceros">[RoT] 暴走開始時の倍ダメージ</h4>
 
@@ -4503,6 +4683,8 @@ GMは、とげの命中をどう判定するかを決める。次の3通りが�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | ローライフ |
+| 知力 | 0 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-rhagodessa">[RoT] 兆候</h4>
 
@@ -4548,6 +4730,8 @@ GMは、とげの命中をどう判定するかを決める。次の3通りが�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | モンスター |
+| 知力 | 2 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-rust-monster">[RoT] 武器がさびる命中とダメージ</h4>
 
@@ -4611,6 +4795,8 @@ GMは、とげの命中をどう判定するかを決める。次の3通りが�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -3 | -1 |
 | 大きさ | タイニー | スモール |
 | タイプ | アニマル | アニマル |
+| 知力 | 2 | 2 |
+| レアリティ | Common | Common |
 
 <h4 class="ms-monster-rat">[RoT] 4匹以下のノーマル・ラット</h4>
 
@@ -4665,6 +4851,8 @@ GMは、とげの命中をどう判定するかを決める。次の3通りが�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 | +1 | +1 |
 | 大きさ | ミディアム | ミディアム | ミディアム |
 | タイプ | コンジュレーション | コンジュレーション | コンジュレーション |
+| 知力 | 7 | 7 | 7 |
+| レアリティ | Common | Common | Common |
 
 <h4 class="ms-monster-living-statue">[RoT] 通常攻撃の回数</h4>
 
@@ -4709,6 +4897,8 @@ GMは、とげの命中をどう判定するかを決める。次の3通りが�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | ヒューマノイド |
+| 知力 | 6 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-lizard-man">[RoT] 兆候</h4>
 
@@ -4749,6 +4939,8 @@ GMは、とげの命中をどう判定するかを決める。次の3通りが�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +1 |
 | 大きさ | ミディアムまたはスモール |
 | タイプ | アンデッド |
+| 知力 | 7 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-wraith">[RoT] 兆候</h4>
 
@@ -4790,6 +4982,8 @@ GMは、とげの命中をどう判定するかを決める。次の3通りが�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | アニマル |
+| 知力 | 2 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-rock-baboon">[RoT] 兆候</h4>
 
@@ -4831,6 +5025,8 @@ GMは、とげの命中をどう判定するかを決める。次の3通りが�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | スモール |
 | タイプ | ローライフ |
+| 知力 | 0 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-robber-fly">[RoT] 兆候</h4>
 
@@ -4869,6 +5065,8 @@ GMは、とげの命中をどう判定するかを決める。次の3通りが�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | +1 |
 | 大きさ | ラージ |
 | タイプ | モンスター |
+| 知力 | 3 |
+| レアリティ | Rare |
 
 <h4 class="ms-monster-wyvern">[RoT] 兆候</h4>
 
@@ -4909,6 +5107,8 @@ GMは、とげの命中をどう判定するかを決める。次の3通りが�
 | <span class="saving-throw">【呪文・ロッド・スタッフ】</span>セービング・スロー | -1 |
 | 大きさ | ミディアム |
 | タイプ | アンデッド |
+| 知力 | 5 |
+| レアリティ | Common |
 
 <h4 class="ms-monster-wight">[RoT] 兆候</h4>
 
