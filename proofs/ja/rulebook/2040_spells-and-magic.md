@@ -1,5 +1,175 @@
 # 呪文と魔法
 
+## クレリックの呪文リスト
+
+「／」の後は、その呪文の逆呪文を示す。
+
+### [互換] クレリックの1レベル呪文
+
+| 番号 | 呪文名 |
+| ---: | --- |
+| 1 | <span class="spell-name">キュア・ライト・ウーンズ</span>／<span class="spell-name">コーズ・ライト・ウーンズ</span> |
+| 2 | <span class="spell-name">ディテクト・イーヴル</span> |
+| 3 | <span class="spell-name">ディテクト・マジック</span> |
+| 4 | <span class="spell-name">ピュリファイ・フード・アンド・ウォーター</span> |
+| 5 | <span class="spell-name">プロテクション・フロム・イーヴル</span> |
+| 6 | <span class="spell-name">ライト</span>／<span class="spell-name">ダークネス</span> |
+| 7 | <span class="spell-name">リムーヴ・フィアー</span>／<span class="spell-name">コーズ・フィアー</span> |
+| 8 | <span class="spell-name">レジスト・コールド</span> |
+
+### [互換] クレリックの2レベル呪文
+
+| 番号 | 呪文名 |
+| ---: | --- |
+| 1 | <span class="spell-name">サイレンス・15フィート・レイディアス</span> |
+| 2 | <span class="spell-name">スネイク・チャーム</span> |
+| 3 | <span class="spell-name">スピーク・ウィズ・アニマルズ</span> |
+| 4 | <span class="spell-name">ノウ・アラインメント</span> |
+| 5 | <span class="spell-name">ファインド・トラップス</span> |
+| 6 | <span class="spell-name">ブレス</span>／<span class="spell-name">ブライト</span> |
+| 7 | <span class="spell-name">ホールド・パーソン</span> |
+| 8 | <span class="spell-name">レジスト・ファイアー</span> |
+
+### [RoT] クレリックの3レベル呪文
+
+| 番号 | 呪文名 |
+| ---: | --- |
+| 1 | <span class="spell-name">キュア・ディジーズ</span>／<span class="spell-name">コーズ・ディジーズ</span> |
+| 2 | <span class="spell-name">キュア・ブラインドネス</span> |
+| 3 | <span class="spell-name">グロウス・オヴ・アニマルズ</span> |
+| 4 | <span class="spell-name">コンティニュアル・ライト</span>／<span class="spell-name">コンティニュアル・ダークネス</span> |
+| 5 | <span class="spell-name">ストライキング</span> |
+| 6 | <span class="spell-name">リムーヴ・カース</span>／<span class="spell-name">カース</span> |
+| 7 | <span class="spell-name">ロケイト・オブジェクト</span> |
+
+### [互換] クレリックの4レベル呪文
+
+| 番号 | 呪文名 |
+| ---: | --- |
+| 1 | <span class="spell-name">キュア・シリアス・ウーンズ</span>／<span class="spell-name">コーズ・シリアス・ウーンズ</span> |
+| 2 | <span class="spell-name">クリエイト・ウォーター</span> |
+| 3 | <span class="spell-name">スティックス・トゥ・スネイクス</span> |
+| 4 | <span class="spell-name">スピーク・ウィズ・プランツ</span> |
+| 5 | <span class="spell-name">ニュートラライズ・ポイズン</span> |
+| 6 | <span class="spell-name">プロテクション・フロム・イーヴル・10フィート・レイディアス</span> |
+
+### [互換] クレリックの5レベル呪文
+
+| 番号 | 呪文名 |
+| ---: | --- |
+| 1 | <span class="spell-name">インセクト・プレイグ</span> |
+| 2 | <span class="spell-name">クエスト</span>／<span class="spell-name">リムーヴ・クエスト</span> |
+| 3 | <span class="spell-name">クリエイト・フード</span> |
+| 4 | <span class="spell-name">コミューン</span> |
+| 5 | <span class="spell-name">ディスペル・イーヴル</span> |
+| 6 | <span class="spell-name">レイズ・デッド</span>／<span class="spell-name">フィンガー・オヴ・デス</span> |
+
+## マジック・ユーザーの呪文リスト
+
+「／」の後は、その呪文の逆呪文を示す。
+
+### [互換] マジック・ユーザーの1レベル呪文
+
+| 番号 | 呪文名 |
+| ---: | --- |
+| 1 | <span class="spell-name">ヴェントリロクイズム</span> |
+| 2 | <span class="spell-name">シールド</span> |
+| 3 | <span class="spell-name">スリープ</span> |
+| 4 | <span class="spell-name">チャーム・パーソン</span> |
+| 5 | <span class="spell-name">ディテクト・マジック</span> |
+| 6 | <span class="spell-name">フローティング・ディスク</span> |
+| 7 | <span class="spell-name">プロテクション・フロム・イーヴル</span> |
+| 8 | <span class="spell-name">ホールド・ポータル</span> |
+| 9 | <span class="spell-name">マジック・ミサイル</span> |
+| 10 | <span class="spell-name">ライト</span>／<span class="spell-name">ダークネス</span> |
+| 11 | <span class="spell-name">リード・マジック</span> |
+| 12 | <span class="spell-name">リード・ランゲージズ</span> |
+
+### [RoT] マジック・ユーザーの2レベル呪文
+
+| 番号 | 呪文名 |
+| ---: | --- |
+| 1 | <span class="spell-name">ESP</span> |
+| 2 | <span class="spell-name">インヴィジビリティ</span> |
+| 3 | <span class="spell-name">ウィザード・ロック</span> |
+| 4 | <span class="spell-name">ウェブ</span> |
+| 5 | <span class="spell-name">コンティニュアル・ライト</span>／<span class="spell-name">コンティニュアル・ダークネス</span> |
+| 6 | <span class="spell-name">ディテクト・イーヴル</span> |
+| 7 | <span class="spell-name">ディテクト・インヴィジブル</span> |
+| 8 | <span class="spell-name">ノック</span> |
+| 9 | <span class="spell-name">ファンタズマル・フォース</span> |
+| 10 | <span class="spell-name">ミラー・イメージ</span> |
+| 11 | <span class="spell-name">レヴィテイト</span> |
+| 12 | <span class="spell-name">ロケイト・オブジェクト</span> |
+
+### [互換] マジック・ユーザーの3レベル呪文
+
+| 番号 | 呪文名 |
+| ---: | --- |
+| 1 | <span class="spell-name">インヴィジビリティ・10フィート・レイディアス</span> |
+| 2 | <span class="spell-name">インフラヴィジョン</span> |
+| 3 | <span class="spell-name">ウォーター・ブリージング</span> |
+| 4 | <span class="spell-name">クレアヴォイアンス</span> |
+| 5 | <span class="spell-name">ディスペル・マジック</span> |
+| 6 | <span class="spell-name">ファイアー・ボール</span> |
+| 7 | <span class="spell-name">フライ</span> |
+| 8 | <span class="spell-name">プロテクション・フロム・イーヴル・10フィート・レイディアス</span> |
+| 9 | <span class="spell-name">プロテクション・フロム・ノーマル・ミサイルズ</span> |
+| 10 | <span class="spell-name">ヘイスト</span> |
+| 11 | <span class="spell-name">ホールド・パーソン</span> |
+| 12 | <span class="spell-name">ライトニング・ボルト</span> |
+
+### [互換] マジック・ユーザーの4レベル呪文
+
+| 番号 | 呪文名 |
+| ---: | --- |
+| 1 | <span class="spell-name">ウィザード・アイ</span> |
+| 2 | <span class="spell-name">ウォール・オヴ・アイス</span> |
+| 3 | <span class="spell-name">ウォール・オヴ・ファイアー</span> |
+| 4 | <span class="spell-name">グロウス・オヴ・プランツ</span> |
+| 5 | <span class="spell-name">コンフュージョン</span> |
+| 6 | <span class="spell-name">チャーム・モンスター</span> |
+| 7 | <span class="spell-name">ディメンション・ドア</span> |
+| 8 | <span class="spell-name">ハルシネイトリー・テレイン</span> |
+| 9 | <span class="spell-name">ポリモーフ・アザーズ</span> |
+| 10 | <span class="spell-name">ポリモーフ・セルフ</span> |
+| 11 | <span class="spell-name">マスモーフ</span> |
+| 12 | <span class="spell-name">リムーヴ・カース</span>／<span class="spell-name">カース</span> |
+
+### [互換] マジック・ユーザーの5レベル呪文
+
+| 番号 | 呪文名 |
+| ---: | --- |
+| 1 | <span class="spell-name">アニメイト・デッド</span> |
+| 2 | <span class="spell-name">ウォール・オヴ・ストーン</span> |
+| 3 | <span class="spell-name">クラウドキル</span> |
+| 4 | <span class="spell-name">コンジャー・エレメンタル</span> |
+| 5 | <span class="spell-name">コンタクト・ハイヤー・プレイン</span> |
+| 6 | <span class="spell-name">テレキネシス</span> |
+| 7 | <span class="spell-name">テレポート</span> |
+| 8 | <span class="spell-name">トランスミュート・ロック・トゥ・マッド</span>／<span class="spell-name">トランスミュート・マッド・トゥ・ロック</span> |
+| 9 | <span class="spell-name">パス・ウォール</span> |
+| 10 | <span class="spell-name">フィーブルマインド</span> |
+| 11 | <span class="spell-name">ホールド・モンスター</span> |
+| 12 | <span class="spell-name">マジック・ジャー</span> |
+
+### [互換] マジック・ユーザーの6レベル呪文
+
+| 番号 | 呪文名 |
+| ---: | --- |
+| 1 | <span class="spell-name">アンチ・マジック・シェル</span> |
+| 2 | <span class="spell-name">インヴィジブル・ストーカー</span> |
+| 3 | <span class="spell-name">ギアス</span>／<span class="spell-name">リムーヴ・ギアス</span> |
+| 4 | <span class="spell-name">コントロール・ウェザー</span> |
+| 5 | <span class="spell-name">ストーン・トゥ・フレッシュ</span>／<span class="spell-name">フレッシュ・トゥ・ストーン</span> |
+| 6 | <span class="spell-name">ディスインテグレイト</span> |
+| 7 | <span class="spell-name">デス・スペル</span> |
+| 8 | <span class="spell-name">パート・ウォーター</span> |
+| 9 | <span class="spell-name">プロジェクテッド・イメージ</span> |
+| 10 | <span class="spell-name">ムーヴ・アース</span> |
+| 11 | <span class="spell-name">リインカーネーション</span> |
+| 12 | <span class="spell-name">ロウアー・ウォーター</span> |
+
 ## 呪文の準備と使用
 
 ### 呪文の記憶・消費・再準備 {.ms-rule-000108}
@@ -86,6 +256,7 @@
 マジック・ユーザーは、呪文書から記憶するときに、通常形か反転形かを選ぶ。
 
 同じ呪文レベルの呪文を複数回記憶できる容量があれば、同じ呪文の通常形と反転形を両方記憶できる。
+
 ### 同種の呪文効果と魔法の品の併用 {.ms-rule-000111}
 
 <h4 class="ms-rule-000111">[互換] 効果の重複と併用</h4>
@@ -137,6 +308,7 @@
 <h5 class="ms-rule-000112">[互換] クレリック</h5>
 
 クレリックは別の扱いで、ある呪文レベルを使えるレベルになれば、そのレベルのクレリックの呪文の一覧にある呪文をどれでも受けられる。
+
 ## 呪文データ
 
 ### ESP {.ms-spell-esp}
@@ -2923,6 +3095,7 @@ GMの審査を受けた場合も、研究できる呪文レベルの上限、費
 呪文の効果を再現しない品は、GMが費用と期間を個別に決める。
 
 強力な品には、必要に応じて、高価な材料や、希少で調達の難しい材料などを条件にできる。
+
 <h5 class="ms-rule-000116">[互換] 費用・期間の参考例</h5>
 
 下の3件の表は、GMが費用と期間を決めるときの参考例である。品目・数量・費用・期間を組にして読み、固定のレシピや、ほかの品の価格を導く一般的な計算式には変えない。
