@@ -1,0 +1,37 @@
+/* Bundled fonts from assets/fonts (SIL Open Font License 1.1).
+   Loading the files here keeps the PDF from depending on whatever
+   fonts are installed on the build machine. */
+@font-face {
+  font-family: "BIZ UDMincho";
+  src: url("../../assets/fonts/biz-udmincho/BIZUDMincho-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "BIZ UDMincho";
+  src: url("../../assets/fonts/biz-udmincho/BIZUDMincho-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "BIZ UDGothic";
+  src: url("../../assets/fonts/biz-udgothic/BIZUDGothic-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "BIZ UDGothic";
+  src: url("../../assets/fonts/biz-udgothic/BIZUDGothic-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Noto Serif JP";
+  src: url("../../assets/fonts/noto-serif-jp/NotoSerifJP%5Bwght%5D.ttf") format("truetype");
+  font-weight: 200 900;
+  font-style: normal;
+}

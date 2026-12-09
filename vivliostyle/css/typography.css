@@ -1,0 +1,60 @@
+body,
+p {
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-body);
+}
+
+/* Headings, tables, and anything else without its own font use the
+   bundled gothic instead of the build machine's default font. */
+body,
+code {
+  font-family: var(--font-family-heading);
+}
+
+p,
+li,
+dt,
+dd,
+blockquote {
+  font-family: var(--font-family-body);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+p {
+  margin-block: 0;
+}
+
+h1 {
+  font-size: calc(var(--size-step) * 22);
+  line-height: calc(var(--rhythm-unit) * 6);
+  margin-block-end: calc(var(--rhythm-unit) * 4);
+}
+
+h2 {
+  font-size: calc(var(--size-step) * 17);
+  line-height: calc(var(--rhythm-unit) * 6);
+  margin-block-end: calc(var(--rhythm-unit) * 2);
+}
+
+h3 {
+  font-size: calc(var(--size-step) * 12);
+  line-height: calc(var(--rhythm-unit) * 4);
+}
+
+h4 {
+  font-size: calc(var(--size-step) * 9);
+  line-height: var(--line-height-body);
+}
+
+h5 {
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-body);
+}
+
+p {
+  margin-block-end: var(--line-height-body);
+}

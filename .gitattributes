@@ -27,6 +27,10 @@
 *.xlsx binary
 *.epub binary
 *.zip binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
 *.7z binary
 *.ttf binary
 *.otf binary

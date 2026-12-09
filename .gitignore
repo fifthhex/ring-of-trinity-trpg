@@ -50,6 +50,9 @@ venv/
 .vivliostyle/
 .playwright/
 
+# Typesetting fonts, kept local until the font selection is final.
+/assets/fonts/
+
 # Note: Do not ignore source manuscripts, licensed assets, or lockfiles.
 
 # RoT local-only audit issues (never commit)

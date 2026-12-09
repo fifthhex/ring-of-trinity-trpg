@@ -18,6 +18,8 @@ RoT独自部分 © 2026 FifthHex
 
 公式ロゴと委託制作イラストには、それぞれの権利者が定める条件が適用されます。
 
+RoTはWizards of the Coast LLCとは提携しておらず、同社による承認・後援を受けた作品ではありません。
+
 ## SRD 5.2.1の帰属表示
 
 > This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.

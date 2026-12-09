@@ -1,0 +1,24 @@
+@page {
+  @bottom-center {
+    content: counter(page);
+    vertical-align: bottom;
+  }
+}
+
+@page :left {
+  margin-left: var(--page-margin-outer);
+  margin-right: var(--page-margin-inner);
+
+  @bottom-center {
+    transform: translate(var(--folio-offset-inline), var(--folio-offset-block));
+  }
+}
+
+@page :right {
+  margin-left: var(--page-margin-inner);
+  margin-right: var(--page-margin-outer);
+
+  @bottom-center {
+    transform: translate(calc(-1 * var(--folio-offset-inline)), var(--folio-offset-block));
+  }
+}

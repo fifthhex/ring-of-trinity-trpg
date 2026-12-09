@@ -1,0 +1,15 @@
+/* Shared dimensions for the type, page, and column layouts. */
+:root {
+  --size-step: 0.4mm;
+  --rhythm-unit: 2.4mm;
+  --font-family-body: "BIZ UDMincho", "Noto Serif JP", serif;
+  --font-family-heading: "BIZ UDGothic", sans-serif;
+  --font-size-body: calc(var(--size-step) * 7);
+  --line-height-body: calc(var(--rhythm-unit) * 2);
+  --column-gap: calc(var(--rhythm-unit) * 3);
+  --page-margin-inner: calc(var(--rhythm-unit) * 9);
+  /* The 182 mm trim adds 2 mm to the outer edge of the 180 mm grid. */
+  --page-margin-outer: calc(var(--rhythm-unit) * 7 + var(--size-step) * 5);
+  --folio-offset-inline: calc((var(--page-margin-inner) - var(--page-margin-outer)) / 2);
+  --folio-offset-block: calc(-4 * var(--rhythm-unit));
+}

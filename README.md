@@ -142,7 +142,7 @@ The "Ring" in *Ring of Trinity* expresses the idea that each of the following th
 
 ### 1. Open Source
 
-The rules manuscripts, production settings, and necessary tools are published on GitHub so that the development can be reviewed and improved. The goal is **to make the illustration-free PDF edition reproducible** without depending on dedicated non-public materials. Specific build steps will be announced once the production environment is prepared and published.
+The rules manuscripts, production settings, and necessary tools are published on GitHub so that the development can be reviewed and improved. The goal is **to make the illustration-free PDF edition reproducible** without depending on dedicated non-public materials. See [Build the Japanese Rulebook PDF](#build-the-japanese-rulebook-pdf).
 
 ### 2. Open License
 
@@ -183,7 +183,38 @@ This repository is the place to manage the RoT rules manuscripts and related pro
 
 For saving throws, for example, two verification results and the verification scripts are published in [docs/saving-throws/](docs/saving-throws/). One checks the transcribed B/X saving throw tables against the original, and all 430 cells match. The other compares RoT saving throws with B/X: 409 of 430 cells (95.12%) match, and the remaining 21 cells are intentional differences.
 
-The current directory listing and runnable build commands will be added after checking the actual files in the repository. To avoid presenting unfinished procedures as usable, no specific commands are listed at this time.
+### Build the Japanese Rulebook PDF
+
+Run the commands from the repository root with Node.js 24 or later and the npm dependencies installed.
+
+#### Build a Single Chapter
+
+Pass the four-digit chapter number at the start of its filename in `proofs/ja/rulebook/` to `build-chapter.mjs`.
+
+```powershell
+node vivliostyle/scripts/build-chapter.mjs 2010
+```
+
+This builds the introduction and writes it to `dist/2010_introduction.pdf`. To build the Adventurers chapter, replace `2010` with `2020`.
+
+#### Build the Full Rulebook
+
+```powershell
+node vivliostyle/scripts/build.mjs
+```
+
+The script builds all chapters in `proofs/ja/rulebook/` in filename order and writes the PDF to `dist/ring-of-trinity-ja.pdf`.
+
+#### Show the Debug Grid
+
+Add `--debug` to load `debug.css` alongside `style.css` and display horizontal guides spaced 4.8 mm apart. Every fourth guide is red, and the others are blue. Adding an `@import` for `debug.css` to `style.css` would also display the guides in regular builds.
+
+```powershell
+node vivliostyle/scripts/build-chapter.mjs 2010 --debug
+node vivliostyle/scripts/build.mjs --debug
+```
+
+These commands write `dist/2010_introduction-debug.pdf` and `dist/ring-of-trinity-ja-debug.pdf`, respectively.
 
 ## Licenses, Credits, and Independent Publishing
 

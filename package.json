@@ -17,5 +17,8 @@
   "dependencies": {
     "marked": "16.4.2",
     "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "@vivliostyle/cli": "11.6.0"
   }
 }
