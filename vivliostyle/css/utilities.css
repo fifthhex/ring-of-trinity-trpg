@@ -1,0 +1,35 @@
+/* Single-purpose classes for use in the VFM manuscripts. */
+
+/* Force a page break: <hr class="page-break"> in the VFM. The rule
+   takes no height or margin, so it does not move the line grid. */
+.page-break {
+  visibility: hidden;
+  break-after: page;
+  border: none;
+  margin: 0;
+  height: 0;
+}
+
+.lts-0\.2mm {
+  letter-spacing: 0.2mm
+}
+
+.lts-0\.4mm {
+  letter-spacing: 0.4mm
+}
+
+.no-wrap {
+  white-space: nowrap;
+}
+
+/* Add 2.4 mm (1U) below a block, such as a .table-wrapper whose header
+   row is half a body line short of the grid. */
+.margin-bottom-2\.4mm {
+  margin-block-end: 2.4mm;
+}
+
+/* One empty body line: <div class="blank-line"></div> in the VFM. Use it
+   to adjust where column balancing splits a section. */
+.blank-line {
+  height: var(--line-height-body);
+}

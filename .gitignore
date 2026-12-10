@@ -50,7 +50,8 @@ venv/
 .vivliostyle/
 .playwright/
 
-# Typesetting fonts, kept local until the font selection is final.
+# Typesetting fonts are not committed; download them from Google Fonts
+# (sources are listed in licenses/THIRD-PARTY.md).
 /assets/fonts/
 
 # Note: Do not ignore source manuscripts, licensed assets, or lockfiles.

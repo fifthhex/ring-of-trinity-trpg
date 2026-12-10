@@ -16,6 +16,21 @@ li > :is(ol, ul) {
   margin-block-end: 0;
 }
 
+/* Keep at least the first two and the last two items of a list together,
+   so no item is left alone at a column or page break. */
+li:first-child {
+  break-after: avoid;
+}
+
+li:last-child {
+  break-before: avoid;
+}
+
+/* Every chapter starts on a left page of the book. */
+section.level1 {
+  break-before: left;
+}
+
 body:not(.single-column) > section.level1 {
   column-count: 2;
   column-gap: var(--column-gap);
@@ -29,7 +44,15 @@ body:not(.single-column) > section.level1 :is(section.level2, section.level3):no
   margin-block-end: calc(var(--rhythm-unit) * 2);
 }
 
-body:not(.single-column) > section.level1 :is(section.level2, section.level3) > :is(p, ol, ul):last-child {
+/* A section that ends with a forced page break needs no trailing space:
+   the page ends there, and the spanner would be pushed to the top of the
+   next page and leave its first line empty. */
+body:not(.single-column) > section.level1 :is(section.level2, section.level3):has(> hr.page-break:last-child)::after {
+  content: none;
+}
+
+body:not(.single-column) > section.level1 :is(section.level2, section.level3) > :is(p, ol, ul, table):last-child,
+body:not(.single-column) > section.level1 :is(section.level2, section.level3) > .table-wrapper:last-child > table {
   margin-block-end: 0;
 }
 

@@ -1,7 +1,26 @@
 @page {
-  @bottom-center {
-    content: counter(page);
-    vertical-align: bottom;
+  margin-top: var(--page-margin-top);
+  margin-bottom: var(--page-margin-bottom);
+
+  /* The folio sits at the outer bottom corner of the text block: bottom
+     left on a left page, bottom right on a right page. The top padding
+     puts the folio line on the body line grid. */
+  @bottom-left {
+    vertical-align: top;
+    padding-top: var(--folio-offset-block);
+    font-family: var(--font-family-body);
+    font-weight: 600;
+    font-size: calc(var(--size-step) * 12);
+    line-height: var(--line-height-body);
+  }
+
+  @bottom-right {
+    vertical-align: top;
+    padding-top: var(--folio-offset-block);
+    font-family: var(--font-family-body);
+    font-weight: 600;
+    font-size: calc(var(--size-step) * 12);
+    line-height: var(--line-height-body);
   }
 }
 
@@ -9,8 +28,9 @@
   margin-left: var(--page-margin-outer);
   margin-right: var(--page-margin-inner);
 
-  @bottom-center {
-    transform: translate(var(--folio-offset-inline), var(--folio-offset-block));
+  @bottom-left {
+    content: counter(page);
+    text-align: left;
   }
 }
 
@@ -18,7 +38,8 @@
   margin-left: var(--page-margin-inner);
   margin-right: var(--page-margin-outer);
 
-  @bottom-center {
-    transform: translate(calc(-1 * var(--folio-offset-inline)), var(--folio-offset-block));
+  @bottom-right {
+    content: counter(page);
+    text-align: right;
   }
 }

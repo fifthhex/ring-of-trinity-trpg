@@ -1,0 +1,33 @@
+/* Remove the Chromium default spacing that would move text off the
+   line grid. Later styles add back only grid-sized bottom margins.
+   :where() keeps these rules at zero specificity. */
+:where(h1, h2, h3, h4, h5, h6, p, ul, ol, dl, dd, blockquote, figure, pre, hr, table) {
+  margin: 0;
+  padding: 0;
+}
+
+/* Table cells default to 1px padding and 2px spacing, which leaves a
+   table's height off the 4.8 mm body line. */
+:where(table) {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* A one-line cell beside a wrapped cell would sit half a line low if
+   centered, so cells align to the top and keep the line grid. */
+:where(th, td) {
+  padding-block: 0;
+  vertical-align: top;
+}
+
+/* Raised and lowered text must not make its line taller. */
+:where(sup, sub) {
+  line-height: 0;
+}
+
+/* Inline code is set in the gothic, whose baseline sits lower in a line
+   box than the body font's. With its own 4.8 mm line height it would
+   hang below the body line and make the line about 0.24 mm taller. */
+:where(code) {
+  line-height: 0;
+}

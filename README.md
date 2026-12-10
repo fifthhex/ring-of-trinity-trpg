@@ -187,6 +187,16 @@ For saving throws, for example, two verification results and the verification sc
 
 Run the commands from the repository root with Node.js 24 or later and the npm dependencies installed.
 
+#### Prepare the Fonts
+
+The typesetting fonts are not included in the repository. They are chosen from fonts published on [Google Fonts](https://fonts.google.com/), but the selection is not final and may change. Before building, prepare the fonts as follows.
+
+1. Check [vivliostyle/css/fonts.css](vivliostyle/css/fonts.css) for the filenames and locations of the fonts in use. They are placed under `assets/fonts/`.
+2. Download each font's files and its license text (`OFL.txt`) from the source listed in [licenses/THIRD-PARTY.md](licenses/THIRD-PARTY.md).
+3. Place the downloaded files at the paths and filenames given in `fonts.css`. The `assets/fonts/` directory is not tracked by Git.
+
+If a font is missing, the build still runs, but the PDF is typeset with other fonts installed on the build machine.
+
 #### Build a Single Chapter
 
 Pass the four-digit chapter number at the start of its filename in `proofs/ja/rulebook/` to `build-chapter.mjs`.

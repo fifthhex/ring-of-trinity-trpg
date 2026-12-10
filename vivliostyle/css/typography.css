@@ -4,6 +4,20 @@ p {
   line-height: var(--line-height-body);
 }
 
+/* Vivliostyle's own Japanese spacing: a quarter-em space between
+   Japanese and Latin text, and trimmed space around adjacent
+   punctuation. Inherited by everything below body. */
+body {
+  text-spacing: auto;
+  /* Spell out what "auto" means in Vivliostyle 2.47, so an update cannot
+     change it: opening brackets at every line start, including the first
+     line of a paragraph, are set half-width flush with the column edge. */
+  text-spacing-trim: trim-start trim-end trim-adjacent;
+  /* Book-style line breaking: no small kana or prolonged sound mark at
+     the start of a line. */
+  line-break: strict;
+}
+
 /* Headings, tables, and anything else without its own font use the
    bundled gothic instead of the build machine's default font. */
 body,
@@ -28,33 +42,63 @@ p {
   margin-block: 0;
 }
 
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-weight: 900;
+  font-feature-settings: "palt";
+  text-spacing: no-autospace;
+}
+
+/* Set each heading's baseline on the body baseline of the last line of
+   its box. The box keeps its size and place on the grid; position:
+   relative only moves the drawn text by the difference between the two
+   baselines. */
+h1,
+h2,
+h3,
+h4,
+h5 {
+  --heading-shift: calc(var(--heading-line) / 2 - var(--line-height-body) + var(--baseline-body) - var(--heading-size) * var(--baseline-ratio-heading));
+  position: relative;
+  top: var(--heading-shift);
+  font-size: var(--heading-size);
+  line-height: var(--heading-line);
+}
+
 h1 {
-  font-size: calc(var(--size-step) * 22);
-  line-height: calc(var(--rhythm-unit) * 6);
+  --heading-size: calc(var(--size-step) * 22);
+  --heading-line: calc(var(--rhythm-unit) * 5);
+  padding-block-end: calc(var(--rhythm-unit) * 7);
   margin-block-end: calc(var(--rhythm-unit) * 4);
 }
 
 h2 {
-  font-size: calc(var(--size-step) * 17);
-  line-height: calc(var(--rhythm-unit) * 6);
-  margin-block-end: calc(var(--rhythm-unit) * 2);
+  --heading-size: calc(var(--size-step) * 17);
+  --heading-line: calc(var(--rhythm-unit) * 5);
+  padding-block-end: calc(var(--rhythm-unit) * 3);
 }
 
 h3 {
-  font-size: calc(var(--size-step) * 12);
-  line-height: calc(var(--rhythm-unit) * 4);
+  --heading-size: calc(var(--size-step) * 12);
+  --heading-line: calc(var(--rhythm-unit) * 3.5);
+  padding-block-end: calc(var(--rhythm-unit) / 2);
 }
 
 h4 {
-  font-size: calc(var(--size-step) * 9);
-  line-height: var(--line-height-body);
+  --heading-size: var(--font-size-body);
+  --heading-line: var(--line-height-body);
 }
 
 h5 {
-  font-size: var(--font-size-body);
-  line-height: var(--line-height-body);
+  --heading-size: var(--font-size-body);
+  --heading-line: var(--line-height-body);
 }
 
 p {
   margin-block-end: var(--line-height-body);
+  /* Japanese body text fills the full column width on every line but the last. */
+  text-align: justify;
 }

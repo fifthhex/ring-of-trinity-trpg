@@ -1,14 +1,41 @@
-/* Align the rules to the body baseline and mark every fourth rule.
+/* Rules at the top of each 4.8 mm line, where every line, block, and
+   margin starts and ends; every fourth one is red. Text sits on the body
+   baseline 3.4 mm below a rule, and a box edge lies on a rule.
    The rules are one tall SVG drawn once, not a gradient or a repeated
    tile: Chromium rasterizes both of those into low-resolution images in
    the PDF, which blurs the rules. The SVG holds 64 rules, enough for a
    full page; each rule is 1/24 of a body line high (0.2 mm). */
 body>section.level1 {
-  --debug-origin: calc(var(--rhythm-unit) + var(--size-step) * 2 + 0.4mm);
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 1536' preserveAspectRatio='none'%3E%3Cg fill-opacity='0.4'%3E%3Crect y='0' width='96' height='1' fill='%230000ff'/%3E%3Crect y='24' width='96' height='1' fill='%230000ff'/%3E%3Crect y='48' width='96' height='1' fill='%230000ff'/%3E%3Crect y='72' width='96' height='1' fill='%23ff0000'/%3E%3Crect y='96' width='96' height='1' fill='%230000ff'/%3E%3Crect y='120' width='96' height='1' fill='%230000ff'/%3E%3Crect y='144' width='96' height='1' fill='%230000ff'/%3E%3Crect y='168' width='96' height='1' fill='%23ff0000'/%3E%3Crect y='192' width='96' height='1' fill='%230000ff'/%3E%3Crect y='216' width='96' height='1' fill='%230000ff'/%3E%3Crect y='240' width='96' height='1' fill='%230000ff'/%3E%3Crect y='264' width='96' height='1' fill='%23ff0000'/%3E%3Crect y='288' width='96' height='1' fill='%230000ff'/%3E%3Crect y='312' width='96' height='1' fill='%230000ff'/%3E%3Crect y='336' width='96' height='1' fill='%230000ff'/%3E%3Crect y='360' width='96' height='1' fill='%23ff0000'/%3E%3Crect y='384' width='96' height='1' fill='%230000ff'/%3E%3Crect y='408' width='96' height='1' fill='%230000ff'/%3E%3Crect y='432' width='96' height='1' fill='%230000ff'/%3E%3Crect y='456' width='96' height='1' fill='%23ff0000'/%3E%3Crect y='480' width='96' height='1' fill='%230000ff'/%3E%3Crect y='504' width='96' height='1' fill='%230000ff'/%3E%3Crect y='528' width='96' height='1' fill='%230000ff'/%3E%3Crect y='552' width='96' height='1' fill='%23ff0000'/%3E%3Crect y='576' width='96' height='1' fill='%230000ff'/%3E%3Crect y='600' width='96' height='1' fill='%230000ff'/%3E%3Crect y='624' width='96' height='1' fill='%230000ff'/%3E%3Crect y='648' width='96' height='1' fill='%23ff0000'/%3E%3Crect y='672' width='96' height='1' fill='%230000ff'/%3E%3Crect y='696' width='96' height='1' fill='%230000ff'/%3E%3Crect y='720' width='96' height='1' fill='%230000ff'/%3E%3Crect y='744' width='96' height='1' fill='%23ff0000'/%3E%3Crect y='768' width='96' height='1' fill='%230000ff'/%3E%3Crect y='792' width='96' height='1' fill='%230000ff'/%3E%3Crect y='816' width='96' height='1' fill='%230000ff'/%3E%3Crect y='840' width='96' height='1' fill='%23ff0000'/%3E%3Crect y='864' width='96' height='1' fill='%230000ff'/%3E%3Crect y='888' width='96' height='1' fill='%230000ff'/%3E%3Crect y='912' width='96' height='1' fill='%230000ff'/%3E%3Crect y='936' width='96' height='1' fill='%23ff0000'/%3E%3Crect y='960' width='96' height='1' fill='%230000ff'/%3E%3Crect y='984' width='96' height='1' fill='%230000ff'/%3E%3Crect y='1008' width='96' height='1' fill='%230000ff'/%3E%3Crect y='1032' width='96' height='1' fill='%23ff0000'/%3E%3Crect y='1056' width='96' height='1' fill='%230000ff'/%3E%3Crect y='1080' width='96' height='1' fill='%230000ff'/%3E%3Crect y='1104' width='96' height='1' fill='%230000ff'/%3E%3Crect y='1128' width='96' height='1' fill='%23ff0000'/%3E%3Crect y='1152' width='96' height='1' fill='%230000ff'/%3E%3Crect y='1176' width='96' height='1' fill='%230000ff'/%3E%3Crect y='1200' width='96' height='1' fill='%230000ff'/%3E%3Crect y='1224' width='96' height='1' fill='%23ff0000'/%3E%3Crect y='1248' width='96' height='1' fill='%230000ff'/%3E%3Crect y='1272' width='96' height='1' fill='%230000ff'/%3E%3Crect y='1296' width='96' height='1' fill='%230000ff'/%3E%3Crect y='1320' width='96' height='1' fill='%23ff0000'/%3E%3Crect y='1344' width='96' height='1' fill='%230000ff'/%3E%3Crect y='1368' width='96' height='1' fill='%230000ff'/%3E%3Crect y='1392' width='96' height='1' fill='%230000ff'/%3E%3Crect y='1416' width='96' height='1' fill='%23ff0000'/%3E%3Crect y='1440' width='96' height='1' fill='%230000ff'/%3E%3Crect y='1464' width='96' height='1' fill='%230000ff'/%3E%3Crect y='1488' width='96' height='1' fill='%230000ff'/%3E%3Crect y='1512' width='96' height='1' fill='%23ff0000'/%3E%3C/g%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-size: 100% calc(var(--line-height-body) * 64);
-  background-position-y: var(--debug-origin);
+  background-position-y: 0;
   box-decoration-break: clone;
+  print-color-adjust: exact;
+}
+
+/* Tint each heading level and the table header cells so their boxes
+   show against the rules. A heading's text is shifted onto the
+   baseline (typography.css), so its tint is drawn on a pseudo-element
+   moved back to where the box sits on the grid. */
+:is(h1, h2, h3, h4, h5)::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: calc(-1 * var(--heading-shift));
+  block-size: 100%;
+  z-index: -1;
+  background-color: var(--debug-tint);
+  print-color-adjust: exact;
+}
+
+h1 { --debug-tint: rgba(255, 0, 0, 0.4); }
+h2 { --debug-tint: rgba(0, 0, 255, 0.4); }
+h3 { --debug-tint: rgba(255, 165, 0, 0.4); }
+h4 { --debug-tint: rgba(0, 160, 0, 0.4); }
+h5 { --debug-tint: rgba(128, 0, 128, 0.4); }
+
+th {
+  background-color: rgba(255, 0, 0, 0.15);
   print-color-adjust: exact;
 }

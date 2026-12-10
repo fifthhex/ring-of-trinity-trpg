@@ -1,6 +1,35 @@
 /* Bundled fonts from assets/fonts (SIL Open Font License 1.1).
    Loading the files here keeps the PDF from depending on whatever
    fonts are installed on the build machine. */
+
+/* Source Serif 4 sets letters, digits, and ASCII symbols in the body
+   text; Noto Serif JP sets the Japanese text. Both use the static
+   weights from the Google Fonts download, not the variable fonts:
+   Chromium writes variable fonts into the PDF as Type 3 glyphs. */
+@font-face {
+  font-family: "Source Serif 4 Latin";
+  src: url("../../assets/fonts/source-serif-4/static/SourceSerif4-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  unicode-range: U+0020-007E;
+}
+
+@font-face {
+  font-family: "Source Serif 4 Latin";
+  src: url("../../assets/fonts/source-serif-4/static/SourceSerif4-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  unicode-range: U+0020-007E;
+}
+
+@font-face {
+  font-family: "Source Serif 4 Latin";
+  src: url("../../assets/fonts/source-serif-4/static/SourceSerif4-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  unicode-range: U+0020-007E;
+}
+
 @font-face {
   font-family: "BIZ UDMincho";
   src: url("../../assets/fonts/biz-udmincho/BIZUDMincho-Regular.ttf") format("truetype");
@@ -31,7 +60,35 @@
 
 @font-face {
   font-family: "Noto Serif JP";
-  src: url("../../assets/fonts/noto-serif-jp/NotoSerifJP%5Bwght%5D.ttf") format("truetype");
-  font-weight: 200 900;
+  src: url("../../assets/fonts/noto-serif-jp/static/NotoSerifJP-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Noto Serif JP";
+  src: url("../../assets/fonts/noto-serif-jp/static/NotoSerifJP-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Zen Kaku Gothic New";
+  src: url("../../assets/fonts/zen-kaku-gothic-new/ZenKakuGothicNew-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Zen Kaku Gothic New";
+  src: url("../../assets/fonts/zen-kaku-gothic-new/ZenKakuGothicNew-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Zen Kaku Gothic New";
+  src: url("../../assets/fonts/zen-kaku-gothic-new/ZenKakuGothicNew-Black.ttf") format("truetype");
+  font-weight: 900;
   font-style: normal;
 }

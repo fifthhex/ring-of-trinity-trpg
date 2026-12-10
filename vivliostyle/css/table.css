@@ -1,0 +1,99 @@
+/* Table styles on the body line grid. Data rows keep the 4.8 mm body
+   line; the header row is fixed at one and a half body lines (3U). The
+   half line this leaves off the grid goes back after the table, with
+   .margin-bottom-2.4mm on the .table-wrapper. */
+table {
+  margin-block-end: var(--line-height-body);
+}
+
+/* Keep a table on one page. A table taller than a page still breaks,
+   because break-inside: avoid only asks the layout to avoid breaking. */
+table,
+.table-wrapper {
+  break-inside: avoid;
+}
+
+/* Half a character on each side of every cell, so neighboring columns
+   are at least one character apart. The outer sides of the table get
+   none, so its text lines up with the body text. */
+th,
+td {
+  padding-inline: calc(var(--font-size-body) / 2);
+}
+
+:is(th, td):first-child {
+  padding-inline-start: 0;
+}
+
+:is(th, td):last-child {
+  padding-inline-end: 0;
+}
+
+/* A one-line header is centered in its row. */
+thead :is(th, td) {
+  height: calc(var(--line-height-body) * 1.5);
+  vertical-align: middle;
+}
+
+/* Odd data rows get a light gray band instead of horizontal rules.
+   Print engines drop backgrounds unless told to keep them. */
+tbody tr:nth-child(odd) {
+  background-color: var(--color-table-stripe);
+  print-color-adjust: exact;
+}
+
+/* One rule under the header row, drawn inside the bottom of each header
+   cell. A border would add its width below the row and push everything
+   after the table off the grid; this rule takes no space. */
+thead :is(th, td) {
+  position: relative;
+}
+
+thead :is(th, td)::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: 0;
+  block-size: var(--table-rule-width);
+  background-color: var(--color-table-rule);
+  print-color-adjust: exact;
+}
+
+/* A wrapped table fills its column, or the text block when the wrapper
+   is .full-width, so its edges line up with the body text. */
+.table-wrapper > table {
+  inline-size: 100%;
+}
+
+/* .equal-columns: the first column holds row labels on one line, and the
+   value columns get equal percentages that leave the rest to it. Keep the
+   sum under 100%: when Chromium has to shrink over-full percentages, the
+   columns come out unequal. 16% fits five value columns at full width. */
+.table-wrapper.equal-columns > table :is(th, td):first-child {
+  inline-size: 0;
+  white-space: nowrap;
+}
+
+.table-wrapper.equal-columns > table :is(th, td):not(:first-child) {
+  inline-size: 16%;
+}
+
+/* VFM writes column alignment as the HTML align attribute. Header cells
+   ignore it in the generated PDF and stay centered, so map it to
+   text-align for every cell. A header with no alignment is set flush
+   left, like the data cells below it. */
+th:not([align]) {
+  text-align: left;
+}
+
+:is(th, td)[align="left"] {
+  text-align: left;
+}
+
+:is(th, td)[align="center"] {
+  text-align: center;
+}
+
+:is(th, td)[align="right"] {
+  text-align: right;
+}

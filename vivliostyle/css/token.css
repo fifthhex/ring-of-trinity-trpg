@@ -2,14 +2,29 @@
 :root {
   --size-step: 0.4mm;
   --rhythm-unit: 2.4mm;
-  --font-family-body: "BIZ UDMincho", "Noto Serif JP", serif;
-  --font-family-heading: "BIZ UDGothic", sans-serif;
+  --font-family-body: "Source Serif 4 Latin", "Noto Serif JP", "BIZ UDMincho", serif;
+  --font-family-heading: "Zen Kaku Gothic New", "BIZ UDGothic", sans-serif;
   --font-size-body: calc(var(--size-step) * 7);
   --line-height-body: calc(var(--rhythm-unit) * 2);
+  /* Where a line box puts the baseline: line-height / 2 + font-size * ratio,
+     where ratio = (ascent - descent) / 2 in em from the font's hhea table.
+     Body: Source Serif 4 0.3505 (BIZ UDPMincho 0.3799); the body line's
+     primary font is the Latin one. Headings: Zen Kaku Gothic New 0.436. */
+  --baseline-ratio-body: 0.3505;
+  --baseline-ratio-heading: 0.436;
+  --baseline-body: calc(var(--line-height-body) / 2 + var(--font-size-body) * var(--baseline-ratio-body));
   --column-gap: calc(var(--rhythm-unit) * 3);
+  /* About 10% black for the odd table rows. */
+  --color-table-stripe: #e6e6e6;
+  --color-table-rule: #000;
+  --table-rule-width: calc(var(--size-step) / 4);
   --page-margin-inner: calc(var(--rhythm-unit) * 9);
   /* The 182 mm trim adds 2 mm to the outer edge of the 180 mm grid. */
   --page-margin-outer: calc(var(--rhythm-unit) * 7 + var(--size-step) * 5);
-  --folio-offset-inline: calc((var(--page-margin-inner) - var(--page-margin-outer)) / 2);
-  --folio-offset-block: calc(-4 * var(--rhythm-unit));
+  /* 43 body lines (86U) between a 9U head and a 12U foot. The 257 mm
+     trim adds the leftover 0.2 mm to the bottom edge of the grid. */
+  --page-margin-top: calc(var(--rhythm-unit) * 9);
+  --page-margin-bottom: calc(var(--rhythm-unit) * 12 + var(--size-step) / 2);
+  /* The folio sits on the fourth body line below the text block. */
+  --folio-offset-block: calc(var(--line-height-body) * 3);
 }
